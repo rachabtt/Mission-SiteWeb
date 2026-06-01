@@ -108,9 +108,9 @@ const appPreviews = [
   description="Mission aide les professionnels de santé à trouver des missions événementielles et les organisateurs à centraliser leur gestion avec MissionAdmin."
 >
   <section id="top" class="overflow-hidden bg-mission-bg">
-    <div class="container-page grid min-h-[calc(100vh-5rem)] items-center gap-12 py-14 lg:grid-cols-[1fr_0.96fr] lg:py-20">
+    <div class="container-page grid items-center gap-10 py-12 sm:py-14 lg:min-h-[calc(100vh-5rem)] lg:grid-cols-[1fr_0.96fr] lg:gap-12 lg:py-20">
       <div class="min-w-0">
-        <h1 class="max-w-4xl text-[2rem] font-semibold leading-[1.08] tracking-tight text-mission-text sm:text-5xl lg:text-6xl">
+        <h1 class="max-w-4xl text-[2rem] font-semibold leading-[1.1] tracking-tight text-mission-text sm:text-5xl sm:leading-[1.08] lg:text-6xl">
           Une app pour les professionnels de santé. Une solution complète pour les organisateurs.
         </h1>
         <p class="mt-6 max-w-2xl text-lg leading-8 text-mission-muted">
@@ -139,7 +139,7 @@ const appPreviews = [
 
       <div class="mx-auto w-full max-w-2xl min-w-0">
         <div class="grid items-center gap-5 sm:grid-cols-[0.72fr_1fr]">
-          <div class="mx-auto flex h-full w-full max-w-[17rem] items-center rounded-[2.5rem] bg-mission-dark p-3 shadow-glow">
+          <div class="mx-auto flex h-full w-full max-w-[16.5rem] items-center rounded-[2.5rem] bg-mission-dark p-3 shadow-glow sm:max-w-[17rem]">
             <div class="w-full rounded-[2rem] bg-white p-4">
               <div class="mx-auto mb-5 h-1.5 w-16 rounded-full bg-mission-line"></div>
               <div class="rounded-[1.5rem] bg-mission-tint p-4">
@@ -161,7 +161,7 @@ const appPreviews = [
             </div>
           </div>
 
-          <div class="flex h-full w-full min-w-0 flex-col justify-center rounded-[2rem] border border-mission-line bg-white p-5 shadow-soft">
+          <div class="hidden h-full w-full min-w-0 flex-col justify-center rounded-[2rem] border border-mission-line bg-white p-5 shadow-soft sm:flex">
             <div class="flex items-start justify-between gap-4 border-b border-mission-line pb-5">
               <div>
                 <p class="text-sm font-semibold text-mission-accent">MissionAdmin</p>
@@ -201,14 +201,14 @@ const appPreviews = [
     </div>
   </section>
 
-  <section class="bg-white py-16 sm:py-20">
+  <section class="bg-white py-14 sm:py-20">
     <div class="container-page">
       <div class="mx-auto max-w-2xl text-center">
         <p class="eyebrow">Deux accès, un même outil</p>
         <h2 class="mt-3 text-3xl font-semibold tracking-tight text-mission-text sm:text-4xl">Un parcours clair pour chaque usage</h2>
       </div>
       <div class="mt-10 grid items-stretch gap-5 lg:grid-cols-2">
-        <article class="flex h-full flex-col rounded-[2.5rem] bg-mission-tint p-7 shadow-sm sm:p-8">
+        <article class="flex h-full flex-col rounded-[2rem] bg-mission-tint p-6 shadow-sm sm:rounded-[2.5rem] sm:p-8">
           <div class="flex items-center justify-between gap-4">
             <div class="flex h-16 w-16 items-center justify-center rounded-[1.4rem] bg-white p-3 shadow-sm">
               <img
@@ -225,7 +225,7 @@ const appPreviews = [
           <h3 class="mt-3 text-3xl font-semibold text-mission-text">Pour les professionnels de santé</h3>
           <p class="mt-4 max-w-xl flex-1 text-lg leading-8 text-mission-muted">Accès gratuit depuis les stores. Découvrir, postuler, suivre ses missions.</p>
           <a
-            class="btn btn-primary mt-8 w-fit px-6"
+            class="btn btn-primary mt-8 w-full px-6 sm:w-fit"
             href={APP_STORE_URL}
             target={APP_STORE_URL === "#" ? undefined : "_blank"}
             rel={APP_STORE_URL === "#" ? undefined : "noopener noreferrer"}
@@ -233,7 +233,7 @@ const appPreviews = [
             Télécharger
           </a>
         </article>
-        <article class="flex h-full flex-col rounded-[2.5rem] bg-mission-dark p-7 text-white shadow-dark sm:p-8">
+        <article class="flex h-full flex-col rounded-[2rem] bg-mission-dark p-6 text-white shadow-dark sm:rounded-[2.5rem] sm:p-8">
           <div class="flex items-center justify-between gap-4">
             <div class="flex h-16 w-16 items-center justify-center rounded-[1.4rem] bg-white/10 p-3 ring-1 ring-white/10">
               <img
@@ -250,7 +250,7 @@ const appPreviews = [
           <h3 class="mt-3 text-3xl font-semibold">Pour les structures organisatrices</h3>
           <p class="mt-4 max-w-xl flex-1 text-lg leading-8 text-mission-darkMuted">MissionAdmin est une application de bureau dédiée aux structures organisatrices pour créer, diffuser et piloter leurs missions depuis une interface centralisée.</p>
           <a
-            class="btn mt-8 w-fit bg-white px-6 text-mission-dark hover:bg-mission-cream"
+            class="btn mt-8 w-full bg-white px-6 text-mission-dark hover:bg-mission-cream sm:w-fit"
             href={MAILTO_MISSIONADMIN_ACCESS}
             target="_blank"
             rel="noopener noreferrer"
@@ -262,7 +262,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section id="app-mobile" class="bg-mission-bg py-16 sm:py-24">
+  <section id="app-mobile" class="bg-mission-bg py-14 sm:py-24">
     <div class="container-page grid items-center gap-12 lg:grid-cols-[0.85fr_1.15fr]">
       <div>
         <p class="eyebrow">App mobile</p>
@@ -276,7 +276,7 @@ const appPreviews = [
         {appSteps.map((step, index) => (
           <article class="rounded-[2rem] border border-mission-line bg-white p-5 shadow-sm">
             <span class="flex h-11 w-11 items-center justify-center rounded-full bg-mission-tint text-sm font-semibold text-mission-primary">{index + 1}</span>
-            <div class="mt-6 h-28 rounded-3xl bg-mission-cream p-4">
+            <div class="mt-5 h-24 rounded-3xl bg-mission-cream p-4 sm:mt-6 sm:h-28">
               {step.visual === "list" && (
                 <div class="space-y-2">
                   <div class="h-3 w-24 rounded-full bg-mission-text"></div>
@@ -310,7 +310,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section class="bg-mission-cream py-16 sm:py-20">
+  <section class="bg-mission-cream py-14 sm:py-20">
     <div class="container-page">
       <div class="mx-auto max-w-3xl text-center">
         <p class="eyebrow">Aperçu de l’app Mission</p>
@@ -323,12 +323,12 @@ const appPreviews = [
       <div class="mt-10 grid gap-5 md:grid-cols-3">
         {appPreviews.map((preview) => (
           <article class="rounded-[2rem] bg-white p-5 shadow-sm">
-            <div class="mx-auto max-w-[15rem] rounded-[2.25rem] bg-mission-dark p-3">
-              <div class="min-h-[21rem] overflow-hidden rounded-[1.75rem] bg-white">
+            <div class="mx-auto max-w-[13.5rem] rounded-[2.25rem] bg-mission-dark p-3 sm:max-w-[15rem]">
+              <div class="min-h-[18rem] overflow-hidden rounded-[1.75rem] bg-white sm:min-h-[21rem]">
                 {preview.hasImage ? (
-                  <img class="h-full min-h-[21rem] w-full object-cover" src={preview.image} alt={preview.title} loading="lazy" />
+                  <img class="h-full min-h-[18rem] w-full object-cover sm:min-h-[21rem]" src={preview.image} alt={preview.title} loading="lazy" />
                 ) : (
-                  <div class="flex min-h-[21rem] flex-col bg-white p-4">
+                  <div class="flex min-h-[18rem] flex-col bg-white p-4 sm:min-h-[21rem]">
                     <div class="mx-auto mb-5 h-1.5 w-14 rounded-full bg-mission-line"></div>
                     {/* TODO: remplacer ce fallback par les vrais screenshots app dans public/images/screens/. */}
                     {preview.fallback === "missions" && (
@@ -383,7 +383,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section id="missionadmin" class="bg-mission-dark py-16 text-white sm:py-24">
+  <section id="missionadmin" class="bg-mission-dark py-14 text-white sm:py-24">
     <div class="container-page">
       <div class="grid gap-10 lg:grid-cols-[0.72fr_1fr] lg:items-start">
         <div>
@@ -420,7 +420,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section id="offres" class="bg-mission-bg py-16 sm:py-24">
+  <section id="offres" class="bg-mission-bg py-14 sm:py-24">
     <div class="container-page">
       <div class="mx-auto max-w-3xl text-center">
         <p class="eyebrow">Offres MissionAdmin</p>
@@ -448,7 +448,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section class="bg-white py-16 sm:py-20">
+  <section class="bg-white py-14 sm:py-20">
     <div class="container-page">
       <div class="grid gap-8 lg:grid-cols-[0.78fr_1fr] lg:items-center">
         <div>
@@ -473,7 +473,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section class="bg-mission-secondary py-12">
+  <section class="bg-mission-secondary py-10 sm:py-12">
     <div class="container-page">
       <div class="rounded-[2rem] bg-white/70 p-6 shadow-sm sm:p-8">
         <div class="grid gap-6 lg:grid-cols-[0.72fr_1fr] lg:items-stretch">
@@ -494,7 +494,7 @@ const appPreviews = [
     </div>
   </section>
 
-  <section class="bg-mission-dark py-16 text-white sm:py-20">
+  <section class="bg-mission-dark py-14 text-white sm:py-20">
     <div class="container-page">
       <div class="grid gap-8 lg:grid-cols-[1fr_auto] lg:items-center">
         <div>
@@ -518,7 +518,7 @@ const appPreviews = [
         </div>
         <div class="flex flex-col gap-3 sm:flex-row lg:flex-col">
           <a
-            class="btn bg-white text-mission-dark hover:bg-mission-cream"
+            class="btn w-full bg-white text-mission-dark hover:bg-mission-cream sm:w-auto"
             href={MAILTO_MISSIONADMIN}
             target="_blank"
             rel="noopener noreferrer"
@@ -526,7 +526,7 @@ const appPreviews = [
             Demander une démo
           </a>
           <a
-            class="btn border border-white/25 text-white hover:bg-white/10"
+            class="btn w-full border border-white/25 text-white hover:bg-white/10 sm:w-auto"
             href={MAILTO_CONTACT}
             target="_blank"
             rel="noopener noreferrer"

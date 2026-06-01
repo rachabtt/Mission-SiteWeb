@@ -12,8 +12,8 @@ const isExternal = (href: string) => !href.startsWith("/") && !href.startsWith("
 ---
 
 <header class="sticky top-0 z-40 border-b border-mission-line/90 bg-white/[0.92] shadow-[0_1px_0_rgba(58,3,7,0.02)] backdrop-blur-xl">
-  <div class="container-page flex flex-wrap items-center justify-between gap-x-3 gap-y-3 py-3.5 sm:gap-x-5">
-    <a href="/#top" class="flex items-center gap-3 font-semibold text-mission-text" aria-label="Accueil Mission">
+  <div class="container-page flex h-16 items-center justify-center sm:h-auto sm:justify-between sm:gap-x-5 sm:gap-y-3 sm:py-3.5">
+    <a href="/#top" class="flex items-center justify-center gap-3 font-semibold text-mission-text sm:justify-start" aria-label="Accueil Mission">
       <img
         class="logo-soft-shadow h-9 w-auto"
         src="/images/mission-logo.png"
@@ -26,7 +26,7 @@ const isExternal = (href: string) => !href.startsWith("/") && !href.startsWith("
       <span class="sr-only text-lg">Mission</span>
     </a>
 
-    <nav class="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-mission-muted sm:order-none sm:w-auto lg:gap-x-7" aria-label="Navigation principale">
+    <nav class="hidden flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-mission-muted sm:flex sm:w-auto lg:gap-x-7" aria-label="Navigation principale">
       {links.map((link) => (
         <a
           class="transition hover:text-mission-text"

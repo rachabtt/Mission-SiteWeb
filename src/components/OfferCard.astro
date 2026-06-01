@@ -18,7 +18,7 @@ const ctaClass = variant === "dark" ? "bg-white text-mission-dark hover:bg-missi
 const isExternal = !href.startsWith("/") && !href.startsWith("#");
 ---
 
-<article class={`flex h-full flex-col rounded-[2rem] border p-7 shadow-soft sm:p-8 ${articleClass}`}>
+<article class={`flex h-full flex-col rounded-[2rem] border p-6 shadow-soft sm:p-8 ${articleClass}`}>
   <p class={`w-fit rounded-full px-3 py-1 text-xs font-semibold uppercase tracking-[0.14em] ${badgeClass}`}>MissionAdmin</p>
   <h3 class="mt-6 text-3xl font-semibold tracking-tight">{title}</h3>
   <p class="mt-4 text-lg font-semibold leading-7">{tagline}</p>
