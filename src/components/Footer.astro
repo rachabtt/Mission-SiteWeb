@@ -1,0 +1,61 @@
+---
+import { MAILTO_CONTACT } from "../config/links";
+
+const mainLinks = [
+  { label: "Télécharger l’app", href: "/#app-mobile" },
+  { label: "Contact", href: MAILTO_CONTACT },
+];
+
+const legalLinks = [
+  { label: "Support", href: "/support" },
+  { label: "Confidentialité", href: "/confidentialite" },
+  { label: "Mentions légales", href: "/mentions-legales" },
+];
+
+const isExternal = (href: string) => !href.startsWith("/") && !href.startsWith("#");
+---
+
+<footer class="border-t border-[rgba(58,3,7,0.08)] bg-mission-bg">
+  <div class="container-page py-10 sm:py-12">
+    <div class="grid gap-8 md:grid-cols-[1fr_auto] md:items-center">
+      <div class="max-w-xl">
+        <div class="flex flex-col gap-3 sm:flex-row sm:items-center sm:gap-4">
+        <img
+          class="logo-soft-shadow h-10 w-10 shrink-0 object-contain"
+          src="/images/mission-logo.png"
+          alt="Mission"
+          width="40"
+          height="40"
+          loading="lazy"
+          onerror="this.remove();this.nextElementSibling.classList.remove('sr-only')"
+        />
+        <span class="sr-only text-lg font-semibold text-mission-text">Mission</span>
+        <p class="text-sm leading-6 text-mission-muted">
+          Diffusion et gestion des missions médicales événementielles.
+        </p>
+        </div>
+      </div>
+
+      <div class="grid gap-4 md:justify-items-end">
+        <nav class="flex flex-wrap gap-3" aria-label="Liens principaux de pied de page">
+          {mainLinks.map((link, index) => (
+            <a
+              class={index === 0 ? "btn btn-primary min-h-10 px-4 py-2 text-xs" : "btn btn-secondary min-h-10 px-4 py-2 text-xs"}
+              href={link.href}
+              target={isExternal(link.href) ? "_blank" : undefined}
+              rel={isExternal(link.href) ? "noopener noreferrer" : undefined}
+            >
+              {link.label}
+            </a>
+          ))}
+        </nav>
+
+        <nav class="flex flex-wrap gap-x-4 gap-y-2 text-xs font-medium text-mission-muted md:justify-end" aria-label="Liens légaux de pied de page">
+          {legalLinks.map((link) => (
+            <a class="transition hover:text-mission-text" href={link.href}>{link.label}</a>
+          ))}
+        </nav>
+      </div>
+    </div>
+  </div>
+</footer>

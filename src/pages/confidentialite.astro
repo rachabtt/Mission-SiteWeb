@@ -1,0 +1,115 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { CONTACT_EMAIL, MAILTO_CONTACT } from "../config/links";
+
+const sections = [
+  {
+    title: "Objet",
+    text: "Mission est une solution de diffusion et de gestion des missions médicales événementielles. L’application mobile Mission permet aux professionnels de santé de consulter les missions disponibles, de postuler et de suivre leurs candidatures. MissionAdmin permet aux structures organisatrices de créer, diffuser et piloter leurs missions.",
+  },
+  {
+    title: "Données collectées",
+    text: "Dans le cadre de l’utilisation de Mission, les données collectées sont limitées aux informations nécessaires à la création, à la vérification et à la gestion des profils professionnels.",
+    list: [
+      "identité",
+      "coordonnées",
+      "spécialité professionnelle",
+      "CV",
+      "numéro RPPS ou justificatifs utiles selon les cas",
+      "informations liées aux candidatures et aux statuts de mission",
+    ],
+  },
+  {
+    title: "Données patient",
+    text: "Mission n’a pas vocation à collecter de données patient. Les informations traitées concernent les professionnels de santé, les structures organisatrices, les missions et les candidatures.",
+  },
+  {
+    title: "Finalités du traitement",
+    text: "Les données sont utilisées pour :",
+    list: [
+      "créer et gérer les comptes professionnels",
+      "vérifier les profils",
+      "permettre la consultation des missions",
+      "permettre le dépôt et le suivi des candidatures",
+      "permettre aux équipes autorisées de gérer les missions et les affectations",
+      "assurer le support utilisateur",
+    ],
+  },
+  {
+    title: "Minimisation et contrôle d’accès",
+    text: "Mission est conçu dans une logique de minimisation des données collectées. L’accès aux informations est encadré selon les rôles et les besoins opérationnels.",
+  },
+  {
+    title: "Hébergement et prestataires techniques",
+    text: "Les données de l’application sont hébergées et traitées via des services techniques nécessaires au fonctionnement de Mission, notamment Supabase pour le backend applicatif.",
+    todo: "TODO : compléter les informations définitives relatives aux prestataires, à l’hébergement du site vitrine et aux conditions contractuelles applicables.",
+  },
+  {
+    title: "Durée de conservation",
+    text: "Les données sont conservées pendant la durée nécessaire aux finalités pour lesquelles elles sont traitées, sauf obligation légale ou demande de suppression applicable.",
+    todo: "TODO : préciser les durées exactes de conservation selon les catégories de données.",
+  },
+  {
+    title: "Droits des utilisateurs",
+    text: "Conformément au RGPD, les utilisateurs peuvent demander l’accès, la rectification ou la suppression de leurs données, dans les conditions prévues par la réglementation applicable.",
+    contact: true,
+  },
+  {
+    title: "Contact",
+    text: "Pour toute question relative à la confidentialité ou aux données personnelles :",
+    contact: true,
+  },
+];
+---
+
+<BaseLayout
+  title="Politique de confidentialité - Mission"
+  description="Politique de confidentialité de Mission, à compléter avant mise en ligne officielle."
+>
+  <section class="bg-mission-bg py-16 sm:py-24">
+    <div class="container-page">
+      <div class="max-w-3xl">
+        <p class="eyebrow">Confidentialité</p>
+        <h1 class="mt-4 text-4xl font-semibold tracking-tight text-mission-text sm:text-5xl">Politique de confidentialité</h1>
+      </div>
+
+      <div class="mt-8 rounded-[2rem] border border-amber-200 bg-amber-50 p-6 text-amber-950">
+        <p class="font-semibold">À compléter avant publication officielle</p>
+        <p class="mt-2 leading-7">
+          Cette politique est à compléter avant mise en ligne officielle, notamment avec les informations définitives relatives au responsable de traitement, à l’hébergement et aux durées de conservation.
+        </p>
+      </div>
+
+      <div class="mt-10 grid gap-5">
+        {sections.map((section) => (
+          <article class="rounded-[2rem] border border-mission-line bg-white p-6 shadow-sm">
+            <h2 class="text-xl font-semibold text-mission-text">{section.title}</h2>
+            <p class="mt-3 leading-7 text-mission-muted">{section.text}</p>
+            {section.list && (
+              <ul class="mt-4 grid gap-2 text-sm leading-6 text-mission-muted sm:grid-cols-2">
+                {section.list.map((item) => (
+                  <li class="rounded-2xl bg-mission-cream px-4 py-3">{item}</li>
+                ))}
+              </ul>
+            )}
+            {section.todo && (
+              <p class="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-semibold leading-6 text-amber-950">
+                {section.todo}
+              </p>
+            )}
+            {section.contact && (
+              <a
+                class="mt-4 inline-flex text-sm font-semibold text-mission-dark hover:text-mission-primary"
+                href={MAILTO_CONTACT}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {CONTACT_EMAIL}
+              </a>
+            )}
+          </article>
+        ))}
+      </div>
+    </div>
+  </section>
+</BaseLayout>

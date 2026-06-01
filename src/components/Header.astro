@@ -1,0 +1,51 @@
+---
+import { MAILTO_CONTACT, MAILTO_MISSIONADMIN } from "../config/links";
+
+const links = [
+  { label: "App mobile", href: "/#app-mobile" },
+  { label: "MissionAdmin", href: "/#missionadmin" },
+  { label: "Offres", href: "/#offres" },
+  { label: "Contact", href: MAILTO_CONTACT },
+];
+
+const isExternal = (href: string) => !href.startsWith("/") && !href.startsWith("#");
+---
+
+<header class="sticky top-0 z-40 border-b border-mission-line/90 bg-white/[0.92] shadow-[0_1px_0_rgba(58,3,7,0.02)] backdrop-blur-xl">
+  <div class="container-page flex flex-wrap items-center justify-between gap-x-3 gap-y-3 py-3.5 sm:gap-x-5">
+    <a href="/#top" class="flex items-center gap-3 font-semibold text-mission-text" aria-label="Accueil Mission">
+      <img
+        class="logo-soft-shadow h-9 w-auto"
+        src="/images/mission-logo.png"
+        alt="Mission"
+        width="132"
+        height="36"
+        loading="eager"
+        onerror="this.remove();this.nextElementSibling.classList.remove('sr-only')"
+      />
+      <span class="sr-only text-lg">Mission</span>
+    </a>
+
+    <nav class="order-3 flex w-full flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-mission-muted sm:order-none sm:w-auto lg:gap-x-7" aria-label="Navigation principale">
+      {links.map((link) => (
+        <a
+          class="transition hover:text-mission-text"
+          href={link.href}
+          target={isExternal(link.href) ? "_blank" : undefined}
+          rel={isExternal(link.href) ? "noopener noreferrer" : undefined}
+        >
+          {link.label}
+        </a>
+      ))}
+    </nav>
+
+    <a
+      class="btn btn-primary hidden sm:inline-flex sm:min-h-11 sm:px-5 sm:py-3 sm:text-sm"
+      href={MAILTO_MISSIONADMIN}
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Demander MissionAdmin
+    </a>
+  </div>
+</header>

@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --mission-primary: #E98A8F;
+    --mission-secondary: #F9D5D7;
+    --mission-tint: #FEEEEE;
+    --mission-accent: #BB8EAB;
+    --mission-text: #2A1F23;
+    --mission-muted: #7A666C;
+    --mission-bg: #FFF8F8;
+    --mission-dark: #3A0307;
+    --mission-cream: #FFF3F3;
+    --mission-dark-muted: #D8B8BC;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply overflow-x-hidden bg-mission-bg text-mission-text antialiased;
+  }
+
+  ::selection {
+    @apply bg-mission-primary text-white;
+  }
+}
+
+@layer components {
+  .container-page {
+    @apply mx-auto max-w-7xl;
+    width: min(calc(100% - 2.5rem), 80rem);
+  }
+
+  @media (min-width: 640px) {
+    .container-page {
+      width: min(calc(100% - 3rem), 80rem);
+    }
+  }
+
+  @media (min-width: 1024px) {
+    .container-page {
+      width: min(calc(100% - 4rem), 80rem);
+    }
+  }
+
+  .eyebrow {
+    @apply text-sm font-semibold uppercase tracking-[0.14em] text-mission-accent;
+  }
+
+  .btn {
+    @apply inline-flex min-h-11 items-center justify-center rounded-full px-5 py-3 text-center text-sm font-semibold transition focus:outline-none focus-visible:ring-2 focus-visible:ring-mission-accent focus-visible:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-mission-dark text-white shadow-sm hover:bg-mission-accent;
+  }
+
+  .btn-secondary {
+    @apply border border-mission-line bg-white text-mission-text hover:border-mission-primary hover:text-mission-text;
+  }
+
+  .logo-soft-shadow {
+    filter: drop-shadow(0 2px 8px rgba(58, 3, 7, 0.35));
+  }
+
+  .mission-monogram {
+    @apply flex items-center justify-center rounded-2xl bg-mission-dark text-lg font-semibold text-mission-secondary ring-1 ring-white/10;
+  }
+}
