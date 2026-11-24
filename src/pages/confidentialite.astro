@@ -2,101 +2,172 @@
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { CONTACT_EMAIL, MAILTO_CONTACT } from "../config/links";
 
-const sections = [
+const LAST_UPDATE = "24 novembre 2026";
+
+type Section = {
+  id?: string;
+  title: string;
+  paragraphs?: string[];
+  list?: string[];
+  after?: string[];
+  contact?: boolean;
+};
+
+const sections: Section[] = [
   {
-    title: "Objet",
-    text: "Mission est une solution de diffusion et de gestion des missions médicales événementielles. L’application mobile Mission permet aux professionnels de santé de consulter les missions disponibles, de postuler et de suivre leurs candidatures. MissionAdmin permet aux structures organisatrices de créer, diffuser et piloter leurs missions.",
-  },
-  {
-    title: "Données collectées",
-    text: "Dans le cadre de l’utilisation de Mission, les données collectées sont limitées aux informations nécessaires à la création, à la vérification et à la gestion des profils professionnels.",
+    title: "1. Responsable du traitement",
+    paragraphs: [
+      "Les données personnelles traitées dans le cadre de l’application mobile Mission (iOS et Android), de l’application MissionAdmin et du site mission.ovh sont placées sous la responsabilité de :",
+    ],
     list: [
-      "identité",
-      "coordonnées",
-      "spécialité professionnelle",
-      "CV",
-      "numéro RPPS ou justificatifs utiles selon les cas",
-      "informations liées aux candidatures et aux statuts de mission",
+      "Mission, société par actions simplifiée (SAS) au capital de 6 500 euros",
+      "Immatriculée au RCS de Nîmes sous le numéro 984 436 113",
+      "Siège social : 558 chemin de Camplanier, 30900 Nîmes, France",
+      `Contact pour toute question relative aux données personnelles : ${CONTACT_EMAIL}`,
     ],
   },
   {
-    title: "Données patient",
-    text: "Mission n’a pas vocation à collecter de données patient. Les informations traitées concernent les professionnels de santé, les structures organisatrices, les missions et les candidatures.",
-  },
-  {
-    title: "Finalités du traitement",
-    text: "Les données sont utilisées pour :",
-    list: [
-      "créer et gérer les comptes professionnels",
-      "vérifier les profils",
-      "permettre la consultation des missions",
-      "permettre le dépôt et le suivi des candidatures",
-      "permettre aux équipes autorisées de gérer les missions et les affectations",
-      "assurer le support utilisateur",
+    title: "2. Objet du service",
+    paragraphs: [
+      "Mission met en relation des professionnels de santé et des structures organisatrices pour des missions médicales, notamment événementielles. L’application mobile permet aux professionnels de santé de consulter les missions disponibles, d’y candidater et de suivre leurs candidatures. MissionAdmin permet aux équipes habilitées de publier les missions et de gérer les candidatures.",
+      "Mission ne collecte aucune donnée relative aux patients.",
     ],
   },
   {
-    title: "Minimisation et contrôle d’accès",
-    text: "Mission est conçu dans une logique de minimisation des données collectées. L’accès aux informations est encadré selon les rôles et les besoins opérationnels.",
+    title: "3. Données collectées",
+    paragraphs: ["Nous collectons uniquement les données nécessaires au fonctionnement du service :"],
+    list: [
+      "Données de compte : adresse e-mail et mot de passe (le mot de passe est stocké sous forme chiffrée et n’est jamais accessible à Mission).",
+      "Données de profil professionnel : nom, prénom, numéro de téléphone, spécialité, précision de spécialité, numéro RPPS.",
+      "Données de vérification : statut de vérification du profil, date de vérification et observations internes de l’équipe Mission.",
+      "Données de candidature : missions auxquelles vous candidatez, date et statut de chaque candidature (en attente, acceptée, refusée).",
+      "Données de consentement : date et version des conditions acceptées.",
+      "Données techniques : identifiant de l’appareil et jeton de notification, utilisés uniquement pour vous envoyer les notifications de l’application, ainsi que le type d’appareil (iOS ou Android).",
+      "Préférences d’affichage (filtres de l’écran d’accueil) : elles sont enregistrées uniquement sur votre téléphone.",
+    ],
+    after: [
+      "Localisation : si vous l’autorisez, l’application utilise la position de votre téléphone pour centrer la carte des missions autour de vous. Cette position n’est ni transmise à Mission ni enregistrée. Vous pouvez refuser ou retirer cette autorisation à tout moment dans les réglages du téléphone, sans conséquence sur le reste du service.",
+      "L’application ne contient aucun outil de mesure d’audience, de publicité ou de suivi publicitaire.",
+    ],
   },
   {
-    title: "Hébergement et prestataires techniques",
-    text: "Les données de l’application sont hébergées et traitées via des services techniques nécessaires au fonctionnement de Mission, notamment Supabase pour le backend applicatif.",
-    todo: "TODO : compléter les informations définitives relatives aux prestataires, à l’hébergement du site vitrine et aux conditions contractuelles applicables.",
+    title: "4. Finalités et bases légales",
+    list: [
+      "Créer et gérer votre compte, vous permettre de consulter les missions et d’y candidater, transmettre votre candidature à l’organisateur : exécution du contrat (conditions d’utilisation).",
+      "Vérifier le statut professionnel des utilisateurs (numéro RPPS, spécialité) : intérêt légitime de Mission et des organisateurs à ne confier des missions médicales qu’à des professionnels de santé habilités.",
+      "Vous envoyer des notifications (nouvelles missions, décision sur une candidature) : votre consentement, donné dans les réglages du téléphone et retirable à tout moment.",
+      "Répondre à vos demandes de support : intérêt légitime.",
+      "Assurer la sécurité du service et prévenir la fraude : intérêt légitime.",
+      "Respecter nos obligations légales et répondre aux demandes des autorités : obligation légale.",
+    ],
   },
   {
-    title: "Durée de conservation",
-    text: "Les données sont conservées pendant la durée nécessaire aux finalités pour lesquelles elles sont traitées, sauf obligation légale ou demande de suppression applicable.",
-    todo: "TODO : préciser les durées exactes de conservation selon les catégories de données.",
+    title: "5. Destinataires des données",
+    list: [
+      "L’équipe Mission habilitée, pour la vérification des profils et la gestion des missions.",
+      "Les organisateurs et responsables de lieu habilités, uniquement pour les missions auxquelles vous avez candidaté : ils voient votre nom, votre spécialité, votre numéro de téléphone, votre adresse e-mail et l’état de vérification de votre profil.",
+      "Nos prestataires techniques, qui agissent sur nos instructions (voir la section suivante).",
+    ],
+    after: ["Vos données ne sont jamais vendues ni louées, et ne sont pas utilisées à des fins publicitaires."],
   },
   {
-    title: "Droits des utilisateurs",
-    text: "Conformément au RGPD, les utilisateurs peuvent demander l’accès, la rectification ou la suppression de leurs données, dans les conditions prévues par la réglementation applicable.",
+    title: "6. Hébergement et prestataires techniques",
+    list: [
+      "Supabase : hébergement de la base de données, authentification et envoi des e-mails de compte. Les données sont stockées dans l’Union européenne (centre de données situé à Paris, France).",
+      "Google Firebase Cloud Messaging : acheminement des notifications sur Android.",
+      "Apple Push Notification service : acheminement des notifications sur iOS.",
+      "Google Maps Platform : affichage de la carte des missions.",
+      "Vercel : hébergement du site mission.ovh.",
+    ],
+    after: [
+      "Certains de ces prestataires sont établis aux États-Unis. Lorsque des données peuvent être transférées hors de l’Union européenne, ces transferts sont encadrés par le cadre de protection des données UE–États-Unis (Data Privacy Framework) ou par les clauses contractuelles types de la Commission européenne.",
+    ],
+  },
+  {
+    title: "7. Durées de conservation",
+    list: [
+      "Compte et profil : pendant toute la durée d’utilisation du service. Un compte inactif depuis 3 ans est supprimé, après information préalable par e-mail.",
+      "Candidatures : pendant la durée du compte, puis supprimées avec lui. Les informations nécessaires à la preuve d’une mission effectuée peuvent être conservées en archive au plus 5 ans, pour la gestion d’éventuels litiges.",
+      "Jetons de notification : supprimés à la déconnexion ou lorsqu’ils ne sont plus valides.",
+      "Échanges avec le support : 3 ans à compter du dernier échange.",
+      "Données de localisation : aucune conservation.",
+    ],
+  },
+  {
+    id: "suppression-compte",
+    title: "8. Suppression de votre compte",
+    paragraphs: [
+      `Vous pouvez demander à tout moment la suppression de votre compte et des données associées en écrivant à ${CONTACT_EMAIL}, depuis l’adresse e-mail de votre compte, avec pour objet « Suppression de compte ». La suppression est effectuée dans un délai de 30 jours et vous est confirmée par e-mail.`,
+      "Sont supprimés : votre compte, votre profil, vos candidatures et vos jetons de notification. Seules les informations que la loi nous oblige à conserver, ou qui sont nécessaires à la gestion d’un litige en cours, sont conservées en archive pour la durée indiquée ci-dessus.",
+    ],
     contact: true,
   },
   {
-    title: "Contact",
-    text: "Pour toute question relative à la confidentialité ou aux données personnelles :",
+    title: "9. Vos droits",
+    paragraphs: [
+      "Conformément au Règlement général sur la protection des données (RGPD) et à la loi Informatique et Libertés, vous disposez des droits suivants sur vos données :",
+    ],
+    list: [
+      "droit d’accès et de rectification (vos informations de profil sont aussi modifiables directement dans l’application) ;",
+      "droit à l’effacement ;",
+      "droit à la limitation du traitement et droit d’opposition ;",
+      "droit à la portabilité de vos données ;",
+      "droit de retirer votre consentement à tout moment (notifications, localisation) ;",
+      "droit de définir des directives relatives au sort de vos données après votre décès.",
+    ],
+    after: [
+      `Pour exercer ces droits, écrivez à ${CONTACT_EMAIL}. Nous répondons dans un délai d’un mois. Si vous estimez, après nous avoir contactés, que vos droits ne sont pas respectés, vous pouvez adresser une réclamation à la CNIL (www.cnil.fr).`,
+    ],
     contact: true,
+  },
+  {
+    title: "10. Sécurité",
+    paragraphs: [
+      "Les échanges entre l’application et nos serveurs sont chiffrés (HTTPS). L’accès aux données est limité selon le rôle de chaque utilisateur : un professionnel de santé n’accède qu’à son propre profil et à ses candidatures, un organisateur uniquement aux candidatures des missions dont il a la charge.",
+    ],
+  },
+  {
+    title: "11. Site mission.ovh",
+    paragraphs: [
+      "Le site mission.ovh n’utilise aucun cookie de mesure d’audience ou de publicité et ne nécessite donc pas de bandeau de consentement. Comme tout site web, son hébergeur enregistre des journaux techniques (dont l’adresse IP) pour assurer la sécurité et le bon fonctionnement du service.",
+    ],
+  },
+  {
+    title: "12. Utilisateurs mineurs",
+    paragraphs: ["Le service est réservé aux professionnels de santé majeurs. Il ne s’adresse pas aux mineurs."],
+  },
+  {
+    title: "13. Modification de la présente politique",
+    paragraphs: [
+      "Cette politique peut être mise à jour pour tenir compte des évolutions du service ou de la réglementation. En cas de modification importante, vous en serez informé dans l’application. La date de dernière mise à jour figure en haut de cette page.",
+    ],
   },
 ];
 ---
 
 <BaseLayout
   title="Politique de confidentialité - Mission"
-  description="Politique de confidentialité de Mission, à compléter avant mise en ligne officielle."
+  description="Politique de confidentialité de Mission : données collectées, finalités, durées de conservation, suppression de compte et droits des utilisateurs."
 >
   <section class="bg-mission-bg py-16 sm:py-24">
     <div class="container-page">
       <div class="max-w-3xl">
         <p class="eyebrow">Confidentialité</p>
         <h1 class="mt-4 text-4xl font-semibold tracking-tight text-mission-text sm:text-5xl">Politique de confidentialité</h1>
-      </div>
-
-      <div class="mt-8 rounded-[2rem] border border-amber-200 bg-amber-50 p-6 text-amber-950">
-        <p class="font-semibold">À compléter avant publication officielle</p>
-        <p class="mt-2 leading-7">
-          Cette politique est à compléter avant mise en ligne officielle, notamment avec les informations définitives relatives au responsable de traitement, à l’hébergement et aux durées de conservation.
-        </p>
+        <p class="mt-4 leading-7 text-mission-muted">Dernière mise à jour : {LAST_UPDATE}</p>
       </div>
 
       <div class="mt-10 grid gap-5">
         {sections.map((section) => (
-          <article class="rounded-[2rem] border border-mission-line bg-white p-6 shadow-sm">
+          <article id={section.id} class="scroll-mt-24 rounded-[2rem] border border-mission-line bg-white p-6 shadow-sm">
             <h2 class="text-xl font-semibold text-mission-text">{section.title}</h2>
-            <p class="mt-3 leading-7 text-mission-muted">{section.text}</p>
+            {section.paragraphs?.map((p) => <p class="mt-3 leading-7 text-mission-muted">{p}</p>)}
             {section.list && (
-              <ul class="mt-4 grid gap-2 text-sm leading-6 text-mission-muted sm:grid-cols-2">
-                {section.list.map((item) => (
-                  <li class="rounded-2xl bg-mission-cream px-4 py-3">{item}</li>
-                ))}
+              <ul class="mt-3 list-disc space-y-2 pl-5 leading-7 text-mission-muted">
+                {section.list.map((item) => <li>{item}</li>)}
               </ul>
             )}
-            {section.todo && (
-              <p class="mt-4 rounded-2xl border border-amber-200 bg-amber-50 px-4 py-3 text-sm font-semibold leading-6 text-amber-950">
-                {section.todo}
-              </p>
-            )}
+            {section.after?.map((p) => <p class="mt-3 leading-7 text-mission-muted">{p}</p>)}
             {section.contact && (
               <a
                 class="mt-4 inline-flex text-sm font-semibold text-mission-dark hover:text-mission-primary"
