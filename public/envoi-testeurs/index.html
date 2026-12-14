@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><title>Envoyer l'invitation aux testeurs Mission</title>
+<style>
+ body{margin:0;background:#feeeef;font-family:-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;color:#3a0d10}
+ .wrap{max-width:820px;margin:0 auto;padding:36px 20px 60px}
+ h1{font-size:26px;margin:0 0 6px} .sub{color:#7a5559;margin:0 0 24px;line-height:1.5}
+ .card{background:#fff;border-radius:22px;padding:24px 26px;margin:0 0 16px}
+ h2{font-size:18px;margin:0 0 14px}
+ .step{display:flex;gap:14px;align-items:flex-start;margin:0 0 16px}
+ .n{flex:0 0 30px;height:30px;border-radius:50%;background:#e98a8f;color:#fff;font-weight:700;display:flex;align-items:center;justify-content:center}
+ .step p{margin:4px 0 0;line-height:1.55}
+ .big{display:inline-block;background:#e98a8f;color:#fff;text-decoration:none;border:0;border-radius:100px;padding:15px 28px;font-size:17px;font-weight:700;cursor:pointer;margin:8px 0 0}
+ button.alt,a.alt{display:inline-block;background:#f9d5d7;color:#3a0d10;text-decoration:none;border:0;border-radius:100px;padding:10px 18px;font-size:15px;font-weight:600;cursor:pointer;margin:6px 8px 0 0}
+ kbd{background:#feeeef;border:1px solid #f0c4c7;border-bottom-width:3px;border-radius:7px;padding:2px 8px;font-family:inherit;font-weight:700}
+ .warn{display:none;background:#fff4d6;border-radius:14px;padding:12px 16px;margin:0 0 16px;line-height:1.5}
+ .ok{color:#2e7d32;font-weight:600;margin-left:6px}
+ iframe{width:100%;height:1400px;border:0;border-radius:22px;background:#feeeef}
+ details summary{cursor:pointer;font-weight:600}
+</style></head><body><div class="wrap">
+<h1>Envoyer l'invitation aux testeurs Mission</h1>
+<p class="sub">Le mail est prêt : il ne reste qu'à ajouter les destinataires. Rien ne part sans votre clic sur « Envoyer ».</p>
+
+<div class="card">
+ <h2>Sur Mac, avec Mail</h2>
+ <div id="warn" class="warn">Cette page n'est pas ouverte dans <strong>Safari</strong>. Copiez son adresse et ouvrez-la dans Safari, ou utilisez la solution de secours plus bas.</div>
+ <div class="step"><div class="n">1</div><p>Ouvrez le mail :<br><a class="big" href="mail.html">Ouvrir le mail</a></p></div>
+ <div class="step"><div class="n">2</div><p>Sur la page du mail, appuyez sur <kbd>Cmd</kbd> + <kbd>I</kbd><br>
+ (ou menu Fichier › Partager › Envoyer cette page par e-mail). Mail ouvre un nouveau message complet, objet compris.</p></div>
+ <div class="step"><div class="n">3</div><p>Ajoutez les adresses des soignants en <strong>Cci</strong> (copie cachée), jamais en « À » : personne ne doit voir les adresses des autres. Puis envoyez.</p></div>
+ <details><summary>Solution de secours (sans Safari)</summary>
+  <p style="line-height:1.55">1. <a class="alt" href="invitation-mission.eml" download>Télécharger le mail</a><br>
+  2. Ouvrez le fichier téléchargé « invitation-mission.eml » : il s'affiche dans Mail.<br>
+  3. Menu Message › <strong>Envoyer à nouveau</strong> (<kbd>Maj</kbd> + <kbd>Cmd</kbd> + <kbd>D</kbd>) : un nouveau message modifiable s'ouvre. Ajoutez les Cci et envoyez.</p>
+ </details>
+</div>
+
+<div class="card">
+ <h2>Avec Gmail ou Outlook dans le navigateur</h2>
+ <div class="step"><div class="n">1</div><p>Ouvrez un nouveau mail. <button class="alt" onclick="copier('sujet')">Copier l'objet</button><span id="ok-sujet" class="ok"></span></p></div>
+ <div class="step"><div class="n">2</div><p><button class="alt" onclick="copier('mail')">Copier le mail</button><span id="ok-mail" class="ok"></span> puis collez-le dans le corps du message (<kbd>Cmd</kbd> + <kbd>V</kbd> ou <kbd>Ctrl</kbd> + <kbd>V</kbd>).</p></div>
+ <div class="step"><div class="n">3</div><p>Destinataires en <strong>Cci</strong>, puis envoyez.</p></div>
+</div>
+
+<p class="sub" style="margin:28px 0 10px">Conseil : envoyez-vous d'abord un essai et regardez-le sur votre téléphone. Sur un Mac en mode sombre, la fenêtre de rédaction affiche le mail en couleurs foncées ; le destinataire, lui, le reçoit normalement.</p>
+<p class="sub" style="margin:0 0 10px">Aperçu du mail :</p>
+<iframe src="mail.html" title="Aperçu du mail"></iframe>
+</div>
+<script>
+const SUJET = "Invitation : testez l'application Mission sur iPhone et Android";
+const ua = navigator.userAgent;
+const safari = /Safari/.test(ua) && !/Chrome|Chromium|CriOS|Edg|OPR|Firefox|FxiOS/.test(ua);
+if (!safari && /Macintosh/.test(ua)) document.getElementById('warn').style.display='block';
+function signe(id){const s=document.getElementById('ok-'+id);s.textContent='Copié ✓';setTimeout(()=>s.textContent='',3000);}
+async function copier(quoi){
+  if (quoi==='sujet'){ try{await navigator.clipboard.writeText(SUJET);}catch(e){const t=document.createElement('textarea');t.value=SUJET;document.body.appendChild(t);t.select();document.execCommand('copy');t.remove();} return signe(quoi); }
+  const f=document.querySelector('iframe'); const doc=f.contentDocument;
+  try{
+    const html='<div style="background-color:#feeeef">'+doc.body.innerHTML+'</div>';
+    await navigator.clipboard.write([new ClipboardItem({'text/html':new Blob([html],{type:'text/html'}),'text/plain':new Blob([doc.body.innerText],{type:'text/plain'})})]);
+  }catch(e){ const r=doc.createRange(); r.selectNodeContents(doc.body); const s=f.contentWindow.getSelection(); s.removeAllRanges(); s.addRange(r); doc.execCommand('copy'); s.removeAllRanges(); }
+  signe(quoi);
+}
+</script></body></html>
