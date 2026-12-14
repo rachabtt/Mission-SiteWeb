@@ -6,7 +6,7 @@
       "titre": "Conditions générales d’utilisation de Mission",
       "entreeEnVigueur": "à décider",
       "nbDecider": 6,
-      "nbVerifier": 8
+      "nbVerifier": 7
     },
     "cgv": {
       "titre": "Conditions générales de vente de Mission",
@@ -92,14 +92,9 @@
     },
     {
       "titre": "Qui fait quoi",
-      "refs": [
-        {
-          "doc": "cgu",
-          "article": 1
-        }
-      ],
-      "question": "Qui signe pour Mission, et qui est directeur de la publication ?",
-      "texte": "Le Kbis le dira. Il faut aussi quelqu’un pour écrire la charte des employeurs, avec une date. Le juriste qui relira les textes n’est pas choisi : on n’a ni nom, ni budget, ni échéance."
+      "refs": [],
+      "question": "Qui signe les CGU et CGV pour Mission ?",
+      "texte": "Il faut aussi quelqu’un pour écrire la charte des employeurs, avec une date. Le juriste qui relira les textes n’est pas choisi : on n’a ni nom, ni budget, ni échéance."
     }
   ],
   "autres": [

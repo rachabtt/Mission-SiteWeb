@@ -2,7 +2,7 @@
 
 La plateforme Mission est éditée par la société Mission, SAS au capital de 6 500 euros, immatriculée au RCS de Nîmes sous le numéro 984 436 113. Son siège est situé 558 chemin de Camplanier, 30900 Nîmes. On peut la joindre à contact@mission.ovh.
 
-Directeur de la publication : <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> sur le Kbis</span>.
+Directeur de la publication : Benoît Buttet, président de Mission.
 
 ## 2. Définitions
 
