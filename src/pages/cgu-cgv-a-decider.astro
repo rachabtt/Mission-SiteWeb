@@ -20,7 +20,7 @@ const toc = [
   active="decider"
   eyebrow={`CGU et CGV · ${data.version}`}
   title="Points à décider"
-  intro="Sept sujets à trancher entre associés, puis les blancs plus courts laissés dans les textes."
+  intro={`Les CGU laissent ${data.docs.cgu.nbDecider} blancs et les CGV ${data.docs.cgv.nbDecider}. Plusieurs portent sur la même question : on les regroupe ici en ${data.sujets.length} sujets à trancher en réunion, puis ${data.autres.length} réglages plus courts. Chaque point renvoie aux articles concernés.`}
   toc={toc}
 >
   <div class="grid gap-5">
@@ -30,7 +30,16 @@ const toc = [
           <span class="flex h-8 w-8 items-center justify-center rounded-full bg-mission-dark text-sm tracking-normal text-white">{i + 1}</span>
           {s.titre}
         </p>
-        <h2 class="mt-5 max-w-[34ch] text-2xl font-semibold leading-snug tracking-tight text-mission-text sm:text-[1.75rem]">{s.question}</h2>
+        {s.refs.length > 0 && (
+          <p class="mt-4 flex flex-wrap gap-1.5">
+            {s.refs.map((r) => (
+              <a class="rounded-full bg-mission-tint px-2.5 py-0.5 text-xs font-semibold text-mission-dark hover:bg-mission-secondary" href={lien(r.doc, r.article)}>
+                {r.doc.toUpperCase()} {r.article}
+              </a>
+            ))}
+          </p>
+        )}
+        <h2 class="mt-4 max-w-[34ch] text-2xl font-semibold leading-snug tracking-tight text-mission-text sm:text-[1.75rem]">{s.question}</h2>
         <p class="mt-4 max-w-[68ch] text-[1.0625rem] leading-8 text-mission-text/80">{s.texte}</p>
       </article>
     ))}

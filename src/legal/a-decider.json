@@ -18,36 +18,86 @@
   "sujets": [
     {
       "titre": "Le prix",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 4
+        }
+      ],
       "question": "Combien coûte une mise en relation, et sur quelle base la compte-t-on ?",
       "texte": "La proposition : un prix fixe, payé par l’organisateur, soit par soignant retenu, soit par mission pourvue. Le montant reste à fixer. L’organisateur qui ne veut pas employer lui-même est orienté vers un prestataire partenaire, qui établit son propre devis selon le matériel, les fiches de paie, les jours et heures, le nombre de médecins. La version de Stéphane part sur une autre logique, un accès gratuit puis des abonnements. Il faut choisir. Viennent ensuite une éventuelle offre de lancement et un tarif pour les gros volumes."
     },
     {
       "titre": "Les désistements",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 6
+        },
+        {
+          "doc": "cgv",
+          "article": 4
+        }
+      ],
       "question": "Que fait-on quand un soignant retenu se désiste, ou qu’un organisateur annule ?",
       "texte": "Pour le salaire et le préavis, le contrat de travail s’applique et Mission n’a pas à s’en mêler. Notre part est plus étroite : rembourser la mise en relation par un avoir, ou trouver un remplaçant sans frais. Il faut aussi dire à partir de combien d’abandons on suspend un compte."
     },
     {
       "titre": "Les prestataires partenaires",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 5
+        }
+      ],
       "question": "Sur quels critères un prestataire entre-t-il dans le réseau ?",
       "texte": "Médicale Assistance est le premier, pas le seul. MA ne peut pas tout assurer, et plusieurs prestataires ouvrent le jeu : l’organisateur compare et choisit. C’est aussi la suite logique de la décision du 30/11 de ne garder aucun lien privilégié. Deux questions restent ouvertes : un partenaire reverse-t-il quelque chose à Mission pour les clients apportés, et publie-t-on la liste sur le site ? Il faut enfin quelqu’un pour démarcher les premiers partenaires."
     },
     {
       "titre": "L’attestation URSSAF",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 7
+        },
+        {
+          "doc": "cgv",
+          "article": 3
+        }
+      ],
       "question": "Quand la demande-t-on, et qui la contrôle ?",
       "texte": "Elle vaut pour tout employeur, organisateur comme prestataire. Les CGV proposent de la demander à l’inscription, puis tous les six mois. Personne n’est encore désigné pour la vérifier, et on n’a pas décidé de ce qui se passe quand elle manque."
     },
     {
       "titre": "Les profils non vérifiés",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 5
+        }
+      ],
       "question": "Un soignant peut-il candidater avant que son numéro RPPS soit contrôlé ?",
       "texte": "Le laisser faire accélère le démarrage. L’en empêcher rassure l’organisateur, mais chaque nouvel inscrit attend que l’équipe ait fait la vérification."
     },
     {
       "titre": "Le périmètre",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 2
+        }
+      ],
       "question": "Mission s’adresse-t-elle à tous les soignants ou aux seuls médecins ?",
       "texte": "La version de Stéphane ne parle que des médecins. La nôtre inclut les infirmiers et les autres professionnels de santé, que l’app propose déjà. Son texte prévoit aussi que l’organisateur cherche lui-même des soignants ; l’app ne le permet pas, l’organisateur ne voit que ceux qui ont candidaté."
     },
     {
       "titre": "Qui fait quoi",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 1
+        }
+      ],
       "question": "Qui signe pour Mission, et qui est directeur de la publication ?",
       "texte": "Le Kbis le dira. Il faut aussi quelqu’un pour écrire la charte des employeurs, avec une date. Le juriste qui relira les textes n’est pas choisi : on n’a ni nom, ni budget, ni échéance."
     }
@@ -141,6 +191,10 @@
         {
           "doc": "cgv",
           "article": 1
+        },
+        {
+          "doc": "cgv",
+          "article": 16
         }
       ],
       "texte": "Le numéro de TVA intracommunautaire, la date d’entrée en vigueur, la grille de prix et le modèle de contrat de travail en annexe."

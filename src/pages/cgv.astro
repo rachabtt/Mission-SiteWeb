@@ -12,7 +12,7 @@ const toc = getHeadings().filter((h) => h.depth === 2);
   eyebrow={`Projet CGV · ${data.version}`}
   title={info.titre.replace(" de Mission", "")}
   toc={toc}
-  meta={[`Version ${data.version} du ${data.date}`, `Entrée en vigueur : ${info.entreeEnVigueur}`, `${info.nbDecider} points à décider`]}
+  meta={[`Version ${data.version} du ${data.date}`, `Entrée en vigueur : ${info.entreeEnVigueur}`, `${info.nbDecider} blancs à remplir`]}
 >
   <article class="legal-prose rounded-[2rem] border border-mission-line bg-white px-6 py-8 shadow-sm sm:px-12 sm:py-12 print:border-0 print:p-0 print:shadow-none">
     <Content />

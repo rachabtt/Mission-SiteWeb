@@ -15,11 +15,15 @@ interface Props {
 }
 
 const { active, title, eyebrow, intro, toc = [], meta = [] } = Astro.props;
+const lienDecider =
+  active === "cgu"
+    ? `Ces ${data.docs.cgu.nbDecider} blancs sont regroupés, avec ceux des CGV, dans les points à décider`
+    : `Ces ${data.docs.cgv.nbDecider} blancs sont regroupés, avec ceux des CGU, dans les points à décider`;
 
 const onglets: { id: Onglet; label: string; href: string; badge?: number }[] = [
   { id: "cgu", label: "CGU", href: "/cgu" },
   { id: "cgv", label: "CGV", href: "/cgv" },
-  { id: "decider", label: "Points à décider", href: "/cgu-cgv-a-decider", badge: data.sujets.length },
+  { id: "decider", label: "Points à décider", href: "/cgu-cgv-a-decider" },
 ];
 ---
 
@@ -69,7 +73,7 @@ const onglets: { id: Onglet; label: string; href: string; badge?: number }[] = [
           </p>
           {active !== "decider" && (
             <a class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-mission-primary hover:text-white print:hidden" href="/cgu-cgv-a-decider">
-              Voir les points encore à décider →
+              {lienDecider} →
             </a>
           )}
         </div>
