@@ -1,0 +1,60 @@
+---
+import LegalDraft from "../components/LegalDraft.astro";
+import { getHeadings as cguHeadings } from "../legal/cgu.md";
+import { getHeadings as cgvHeadings } from "../legal/cgv.md";
+import data from "../legal/a-decider.json";
+
+const slugs: Record<string, string[]> = {
+  cgu: cguHeadings().filter((h) => h.depth === 2).map((h) => h.slug),
+  cgv: cgvHeadings().filter((h) => h.depth === 2).map((h) => h.slug),
+};
+const lien = (doc: string, article: number) => `/${doc}#${slugs[doc][article - 1] ?? ""}`;
+
+const toc = [
+  ...data.sujets.map((s, i) => ({ slug: `sujet-${i + 1}`, text: s.titre })),
+  { slug: "autres-blancs", text: "Les autres blancs" },
+];
+---
+
+<LegalDraft
+  active="decider"
+  eyebrow={`CGU et CGV · ${data.version}`}
+  title="Points à décider"
+  intro="Sept sujets à trancher entre associés, puis les blancs plus courts laissés dans les textes."
+  toc={toc}
+>
+  <div class="grid gap-5">
+    {data.sujets.map((s, i) => (
+      <article id={`sujet-${i + 1}`} class="scroll-mt-28 rounded-[2rem] border border-mission-line bg-white p-6 shadow-sm sm:p-10">
+        <p class="flex items-center gap-3 text-sm font-semibold uppercase tracking-[0.12em] text-mission-accent">
+          <span class="flex h-8 w-8 items-center justify-center rounded-full bg-mission-dark text-sm tracking-normal text-white">{i + 1}</span>
+          {s.titre}
+        </p>
+        <h2 class="mt-5 max-w-[34ch] text-2xl font-semibold leading-snug tracking-tight text-mission-text sm:text-[1.75rem]">{s.question}</h2>
+        <p class="mt-4 max-w-[68ch] text-[1.0625rem] leading-8 text-mission-text/80">{s.texte}</p>
+      </article>
+    ))}
+  </div>
+
+  <section id="autres-blancs" class="mt-16 scroll-mt-28">
+    <h2 class="text-2xl font-semibold tracking-tight text-mission-text">Les autres blancs</h2>
+    <p class="mt-2 max-w-2xl leading-7 text-mission-muted">Des réglages plus courts. Chaque renvoi ouvre l’article concerné.</p>
+    <dl class="mt-6 divide-y divide-mission-line rounded-[2rem] border border-mission-line bg-white px-6 shadow-sm sm:px-10">
+      {data.autres.map((a) => (
+        <div class="grid gap-2 py-6 md:grid-cols-[14rem_minmax(0,1fr)] md:gap-8">
+          <dt>
+            <p class="font-semibold text-mission-text">{a.theme}</p>
+            <p class="mt-2 flex flex-wrap gap-1.5">
+              {a.refs.map((r) => (
+                <a class="rounded-full bg-mission-tint px-2.5 py-0.5 text-xs font-semibold text-mission-dark hover:bg-mission-secondary" href={lien(r.doc, r.article)}>
+                  {r.doc.toUpperCase()} {r.article}
+                </a>
+              ))}
+            </p>
+          </dt>
+          <dd class="max-w-[68ch] leading-7 text-mission-text/80">{a.texte}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+</LegalDraft>

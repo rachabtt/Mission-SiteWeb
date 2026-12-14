@@ -71,3 +71,84 @@
     @apply flex items-center justify-center rounded-2xl bg-mission-dark text-lg font-semibold text-mission-secondary ring-1 ring-white/10;
   }
 }
+
+/* Projets de CGU / CGV */
+@layer components {
+  .draft-banner {
+    @apply flex max-w-3xl items-start gap-4 rounded-2xl bg-mission-dark px-5 py-4 text-white shadow-dark;
+  }
+
+  .draft-banner-icon {
+    @apply flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-mission-primary text-base font-bold text-mission-dark;
+  }
+
+  .mark {
+    @apply rounded-md px-1.5 py-0.5;
+    -webkit-box-decoration-break: clone;
+    box-decoration-break: clone;
+  }
+
+  .mark-label {
+    @apply mr-0.5 whitespace-nowrap text-[0.72em] font-bold uppercase tracking-[0.06em];
+  }
+
+  .mark-decider {
+    background: #fde1e3;
+    color: #7a1d27;
+  }
+
+  .mark-verifier {
+    background: #efe6ee;
+    color: #5a3550;
+  }
+
+  .mark-completer {
+    background: #f1eded;
+    color: #5f5256;
+  }
+
+  .toc-link {
+    @apply -ml-px block border-l border-transparent py-1 pl-4 leading-5 text-mission-muted transition hover:border-mission-primary hover:text-mission-dark;
+  }
+
+  .legal-prose {
+    @apply text-[1.0625rem] leading-8 text-mission-text/85;
+  }
+
+  .legal-prose h2 {
+    @apply mt-12 scroll-mt-28 border-t border-mission-line pt-10 text-2xl font-semibold tracking-tight text-mission-text;
+  }
+
+  .legal-prose h2:first-child {
+    @apply mt-0 border-t-0 pt-0;
+  }
+
+  .legal-prose p {
+    @apply mt-4 max-w-[68ch];
+  }
+
+  .legal-prose h2 + p {
+    @apply mt-5;
+  }
+
+  .legal-prose strong {
+    @apply font-semibold text-mission-dark;
+  }
+
+  .legal-prose ul {
+    @apply mt-4 list-disc space-y-2 pl-6;
+  }
+
+  .legal-prose > p:last-child {
+    @apply mt-12 rounded-2xl bg-mission-tint px-5 py-4 text-base leading-7;
+  }
+}
+
+@media print {
+  .draft-banner {
+    @apply bg-white text-mission-text shadow-none ring-1 ring-mission-dark;
+  }
+  .draft-banner .text-white\/80 {
+    @apply text-mission-muted;
+  }
+}

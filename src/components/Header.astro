@@ -11,7 +11,7 @@ const links = [
 const isExternal = (href: string) => !href.startsWith("/") && !href.startsWith("#");
 ---
 
-<header class="sticky top-0 z-40 border-b border-mission-line/90 bg-white/[0.92] shadow-[0_1px_0_rgba(58,3,7,0.02)] backdrop-blur-xl">
+<header class="print:hidden sticky top-0 z-40 border-b border-mission-line/90 bg-white/[0.92] shadow-[0_1px_0_rgba(58,3,7,0.02)] backdrop-blur-xl">
   <div class="container-page flex h-16 items-center justify-center sm:h-auto sm:justify-between sm:gap-x-5 sm:gap-y-3 sm:py-3.5">
     <a href="/#top" class="flex items-center justify-center gap-3 font-semibold text-mission-text sm:justify-start" aria-label="Accueil Mission">
       <img

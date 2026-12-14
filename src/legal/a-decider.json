@@ -1,0 +1,289 @@
+{
+  "version": "v0.2",
+  "date": "14 décembre 2026",
+  "docs": {
+    "cgu": {
+      "titre": "Conditions générales d’utilisation de Mission",
+      "entreeEnVigueur": "à décider",
+      "nbDecider": 6,
+      "nbVerifier": 8
+    },
+    "cgv": {
+      "titre": "Conditions générales de vente de Mission",
+      "entreeEnVigueur": "à décider",
+      "nbDecider": 19,
+      "nbVerifier": 8
+    }
+  },
+  "sujets": [
+    {
+      "titre": "Le prix",
+      "question": "Combien coûte une mise en relation, et sur quelle base la compte-t-on ?",
+      "texte": "La proposition : un prix fixe, payé par l’organisateur, soit par soignant retenu, soit par mission pourvue. Le montant reste à fixer. L’organisateur qui ne veut pas employer lui-même est orienté vers un prestataire partenaire, qui établit son propre devis selon le matériel, les fiches de paie, les jours et heures, le nombre de médecins. La version de Stéphane part sur une autre logique, un accès gratuit puis des abonnements. Il faut choisir. Viennent ensuite une éventuelle offre de lancement et un tarif pour les gros volumes."
+    },
+    {
+      "titre": "Les désistements",
+      "question": "Que fait-on quand un soignant retenu se désiste, ou qu’un organisateur annule ?",
+      "texte": "Pour le salaire et le préavis, le contrat de travail s’applique et Mission n’a pas à s’en mêler. Notre part est plus étroite : rembourser la mise en relation par un avoir, ou trouver un remplaçant sans frais. Il faut aussi dire à partir de combien d’abandons on suspend un compte."
+    },
+    {
+      "titre": "Les prestataires partenaires",
+      "question": "Sur quels critères un prestataire entre-t-il dans le réseau ?",
+      "texte": "Médicale Assistance est le premier. D’autres viendront couvrir les régions où elle est peu présente, à commencer par le Nord, ce qui va dans le sens de la décision du 30/11 de ne garder aucun lien privilégié. Deux questions restent ouvertes : un partenaire reverse-t-il quelque chose à Mission pour les clients apportés, et publie-t-on la liste sur le site ? Il faut enfin quelqu’un pour démarcher les premiers partenaires du Nord."
+    },
+    {
+      "titre": "L’attestation URSSAF",
+      "question": "Quand la demande-t-on, et qui la contrôle ?",
+      "texte": "Elle vaut pour tout employeur, organisateur comme prestataire. Les CGV proposent de la demander à l’inscription, puis tous les six mois. Personne n’est encore désigné pour la vérifier, et on n’a pas décidé de ce qui se passe quand elle manque."
+    },
+    {
+      "titre": "Les profils non vérifiés",
+      "question": "Un soignant peut-il candidater avant que son numéro RPPS soit contrôlé ?",
+      "texte": "Le laisser faire accélère le démarrage. L’en empêcher rassure l’organisateur, mais chaque nouvel inscrit attend que l’équipe ait fait la vérification."
+    },
+    {
+      "titre": "Le périmètre",
+      "question": "Mission s’adresse-t-elle à tous les soignants ou aux seuls médecins ?",
+      "texte": "La version de Stéphane ne parle que des médecins. La nôtre inclut les infirmiers et les autres professionnels de santé, que l’app propose déjà. Son texte prévoit aussi que l’organisateur cherche lui-même des soignants ; l’app ne le permet pas, l’organisateur ne voit que ceux qui ont candidaté."
+    },
+    {
+      "titre": "Qui fait quoi",
+      "question": "Qui signe pour Mission, et qui est directeur de la publication ?",
+      "texte": "Le Kbis le dira. Il faut aussi quelqu’un pour écrire la charte des employeurs, avec une date. Le juriste qui relira les textes n’est pas choisi : on n’a ni nom, ni budget, ni échéance."
+    }
+  ],
+  "autres": [
+    {
+      "theme": "Paiement",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 6
+        }
+      ],
+      "texte": "Délai (30 jours proposés, 60 au plus selon la loi), moyen (virement, prélèvement ou carte), facture à chaque mise en relation ou une fois par mois, taux des pénalités de retard (au moins trois fois le taux légal)."
+    },
+    {
+      "theme": "Préavis",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 4
+        },
+        {
+          "doc": "cgv",
+          "article": 7
+        },
+        {
+          "doc": "cgv",
+          "article": 15
+        },
+        {
+          "doc": "cgu",
+          "article": 14
+        }
+      ],
+      "texte": "Un mois proposé pour résilier, pour changer un prix et pour une nouvelle version des CGV ; quinze jours pour une nouvelle version des CGU."
+    },
+    {
+      "theme": "Responsabilité",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 11
+        }
+      ],
+      "texte": "Le plafond. La proposition est le montant payé par le client sur les douze derniers mois."
+    },
+    {
+      "theme": "Support",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 8
+        }
+      ],
+      "texte": "Par quel canal, et sous quel délai."
+    },
+    {
+      "theme": "Justificatifs",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 5
+        }
+      ],
+      "texte": "Les soignants les envoient dans l’app ou par e-mail ; durée de conservation à fixer."
+    },
+    {
+      "theme": "Suppression du compte",
+      "refs": [
+        {
+          "doc": "cgu",
+          "article": 13
+        }
+      ],
+      "texte": "Depuis l’app ou par e-mail. L’App Store et Google Play imposent l’app, le choix est donc vite fait."
+    },
+    {
+      "theme": "Références",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 13
+        }
+      ],
+      "texte": "Mission peut-elle citer ses clients ?"
+    },
+    {
+      "theme": "À compléter",
+      "refs": [
+        {
+          "doc": "cgv",
+          "article": 1
+        }
+      ],
+      "texte": "Le numéro de TVA intracommunautaire, la date d’entrée en vigueur, la grille de prix et le modèle de contrat de travail en annexe."
+    }
+  ],
+  "decisions": [
+    {
+      "doc": "cgu",
+      "article": "5. Inscription",
+      "index": 4,
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> un profil non vérifié peut-il candidater ?</span>"
+    },
+    {
+      "doc": "cgu",
+      "article": "5. Inscription",
+      "index": 4,
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> envoi des justificatifs dans l’application ou par e-mail, et durée de conservation ; la politique de confidentialité devra être mise à jour en conséquence.</span>"
+    },
+    {
+      "doc": "cgu",
+      "article": "6. Fonctionnement",
+      "index": 5,
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> conséquences sur le compte d’un Soignant qui se désiste souvent, ou d’un Organisateur qui annule souvent.</span>"
+    },
+    {
+      "doc": "cgu",
+      "article": "7. Obligations des utilisateurs",
+      "index": 6,
+      "html": "Celui qui emploie fournit à Mission son attestation de vigilance URSSAF à jour, qui prouve qu’il déclare bien ses salariés <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à quel moment, à quelle fréquence ; à préciser dans la charte</span>."
+    },
+    {
+      "doc": "cgu",
+      "article": "13. Fin du compte",
+      "index": 12,
+      "html": "L’utilisateur peut supprimer son compte quand il le souhaite <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> depuis l’application, comme l’exigent l’App Store et Google Play, ou par e-mail</span>."
+    },
+    {
+      "doc": "cgu",
+      "article": "14. Modifications",
+      "index": 13,
+      "html": "Pour un changement important, les utilisateurs sont prévenus dans l’application au moins <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> 15</span> jours avant."
+    },
+    {
+      "doc": "cgv",
+      "article": "1. Parties",
+      "index": 0,
+      "html": "N° de TVA intracommunautaire : <span class=\"mark mark-completer\"><span class=\"mark-label\">À compléter</span></span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "3. Rôle de Mission",
+      "index": 2,
+      "html": "Il transmet alors à Mission son attestation de vigilance URSSAF à jour <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à l’inscription, puis tous les six mois ?</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "4. Le service et son prix",
+      "index": 3,
+      "html": "Le Client paie une mise en relation, au prix de <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span> euros HT."
+    },
+    {
+      "doc": "cgv",
+      "article": "4. Le service et son prix",
+      "index": 3,
+      "html": "Elle est due pour chaque <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> Soignant retenu, ou Mission pourvue</span>, au moment où le Client accepte la Candidature dans la Plateforme."
+    },
+    {
+      "doc": "cgv",
+      "article": "4. Le service et son prix",
+      "index": 3,
+      "html": "Restent à fixer : <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span> un éventuel tarif dégressif ou forfait pour les gros volumes, une offre de lancement (la première mise en relation offerte, par exemple), et ce qui se passe quand un Soignant retenu se désiste (avoir ou remplacement sans frais)."
+    },
+    {
+      "doc": "cgv",
+      "article": "4. Le service et son prix",
+      "index": 3,
+      "html": "Le nouveau prix s’applique aux mises en relation faites après l’avoir annoncé au Client <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> avec quel préavis ; un mois ?</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "5. Passer par un prestataire partenaire",
+      "index": 4,
+      "html": "La liste à jour est disponible sur demande <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> ou publiée sur mission.ovh</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "5. Passer par un prestataire partenaire",
+      "index": 4,
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> un prestataire partenaire verse-t-il quelque chose à Mission pour les clients apportés ? Si oui, à indiquer au Client, et selon les mêmes règles pour tous.</span>"
+    },
+    {
+      "doc": "cgv",
+      "article": "6. Facturation et paiement",
+      "index": 5,
+      "html": "Mission facture les mises en relation <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à chaque acceptation, ou une fois par mois</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "6. Facturation et paiement",
+      "index": 5,
+      "html": "Elles se paient à <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> 30</span> jours date de facture, la loi interdisant de dépasser 60 jours (article L. 441-10 du code de commerce), par virement <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> ou prélèvement, ou carte</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "6. Facturation et paiement",
+      "index": 5,
+      "html": "En cas de retard, des pénalités courent de plein droit au taux de <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> au moins trois fois le taux d’intérêt légal</span>, plus une indemnité forfaitaire de 40 euros pour frais de recouvrement (article D. 441-5 du code de commerce)."
+    },
+    {
+      "doc": "cgv",
+      "article": "7. Durée et résiliation",
+      "index": 6,
+      "html": "Chaque partie peut y mettre fin à tout moment par écrit, avec un préavis de <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> un mois</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "8. Engagements de Mission",
+      "index": 7,
+      "html": "Elle répond aux demandes de support <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> par quel canal et sous quel délai</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "11. Responsabilité",
+      "index": 10,
+      "html": "Sa responsabilité est limitée aux dommages directs et plafonnée au montant HT payé par le Client sur les 12 derniers mois <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> plafond. À VÉRIFIER : validité au regard des articles 1170 et 1171 du code civil et L. 442-1 du code de commerce</span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "13. Propriété intellectuelle",
+      "index": 12,
+      "html": "Sauf refus écrit, Mission peut citer son nom comme référence <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "15. Modifications",
+      "index": 14,
+      "html": "La nouvelle version s’applique aux Commandes passées ensuite et, pour les contrats en cours, un mois après que le Client en a été informé <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span>."
+    },
+    {
+      "doc": "cgv",
+      "article": "Annexes",
+      "index": -1,
+      "html": "Annexes à prévoir : la grille de prix <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span>, l’accord de traitement de données, la charte de Mission pour tous les employeurs, organisateurs comme prestataires (décidée le 30/11/2026, à rédiger), un modèle de contrat de travail mis à la disposition des Clients <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span>, la procédure de vérification des Soignants."
+    }
+  ]
+}

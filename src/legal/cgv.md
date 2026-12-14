@@ -1,0 +1,108 @@
+## 1. Parties
+
+Ces conditions générales de vente (CGV) s'appliquent aux services vendus par la société Mission, SAS au capital de 6 500 euros, immatriculée au RCS de Nîmes sous le numéro 984 436 113, dont le siège est au 558 chemin de Camplanier, 30900 Nîmes. N° de TVA intracommunautaire : <span class="mark mark-completer"><span class="mark-label">À compléter</span></span>.
+
+Elles s'adressent aux professionnels qui publient des missions sur la Plateforme (ci-après « le Client ») : établissements, organisateurs d'événements, associations, prestataires de médicalisation. Elles ne s'appliquent pas aux consommateurs.
+
+## 2. Champ d'application
+
+Les CGV forment le socle de la relation commerciale (article L. 441-1 du code de commerce). Elles l'emportent sur les conditions d'achat du Client, sauf accord écrit de Mission. Le contrat est conclu quand le Client signe un devis ou un bon de commande, ou s'inscrit en ligne (ci-après « la Commande »).
+
+Le Client accepte aussi les conditions générales d'utilisation (CGU) et les fait accepter aux personnes qui utilisent MissionAdmin pour lui. Les termes définis dans les CGU gardent le même sens ici. En cas de contradiction, la Commande l'emporte, puis les CGV, puis les CGU.
+
+## 3. Rôle de Mission
+
+Mission fournit un service de mise en relation et l'outil MissionAdmin. **Elle n'emploie aucun Soignant.** Elle n'est ni employeur, ni entreprise de travail temporaire, ni prestataire de soins, et ne perçoit ni ne reverse la rémunération des Soignants. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> si un paiement via la Plateforme est envisagé un jour : il faudrait passer par un prestataire de paiement agréé.</span>
+
+**Dans tous les cas, les Soignants sont salariés.** Médecins, infirmiers et autres professionnels de santé ne peuvent pas intervenir comme indépendants ni être payés en simples défraiements. Pour les employer, le Client a deux possibilités.
+
+Il les emploie lui-même et assume seul les obligations de l'employeur : contrat, déclarations, cotisations, paie. Il transmet alors à Mission son attestation de vigilance URSSAF à jour <span class="mark mark-decider"><span class="mark-label">À décider</span> à l'inscription, puis tous les six mois ?</span>.
+
+Ou il passe par un prestataire. Mission lui propose ses prestataires partenaires, mais le Client reste libre d'en choisir un autre. Le prestataire salarie alors les Soignants, contracte directement avec le Client (article 5) et fournit lui aussi son attestation URSSAF à Mission. Tout employeur adhère à la charte de Mission, annexée aux présentes.
+
+## 4. Le service et son prix
+
+Le Client publie ses Missions dans MissionAdmin, gère ses lieux et ses Responsables de lieu, reçoit les Candidatures, consulte les profils des Soignants qui ont candidaté, accepte ou refuse depuis son Mac ou son téléphone et exporte son planning. Le support technique est inclus.
+
+**Le Client paie une mise en relation**, au prix de <span class="mark mark-decider"><span class="mark-label">À décider</span></span> euros HT. Elle est due pour chaque <span class="mark mark-decider"><span class="mark-label">À décider</span> Soignant retenu, ou Mission pourvue</span>, au moment où le Client accepte la Candidature dans la Plateforme. Le prix est fixe : il ne dépend pas de la rémunération du Soignant. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> confirmer que ce mode de calcul évite tout partage d'honoraires.</span>
+
+Restent à fixer : <span class="mark mark-decider"><span class="mark-label">À décider</span></span> un éventuel tarif dégressif ou forfait pour les gros volumes, une offre de lancement (la première mise en relation offerte, par exemple), et ce qui se passe quand un Soignant retenu se désiste (avoir ou remplacement sans frais).
+
+Les prix sont hors taxes ; la TVA s'y ajoute au taux en vigueur, 20 % aujourd'hui. Mission peut les changer pour l'avenir. Le nouveau prix s'applique aux mises en relation faites après l'avoir annoncé au Client <span class="mark mark-decider"><span class="mark-label">À décider</span> avec quel préavis ; un mois ?</span>.
+
+Le Client ne doit pas contourner la Plateforme : engager directement, pour la même Mission, un Soignant qu'il a connu par elle, sans passer par la mise en relation. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> validité et durée d'une telle clause.</span>
+
+## 5. Passer par un prestataire partenaire
+
+Si le Client ne peut pas ou ne veut pas employer lui-même les Soignants, Mission lui propose un prestataire partenaire présent dans sa région. Le premier est Médicale Assistance ; d'autres rejoindront le réseau pour couvrir le reste du territoire. La liste à jour est disponible sur demande <span class="mark mark-decider"><span class="mark-label">À décider</span> ou publiée sur mission.ovh</span>.
+
+Le prestataire établit son propre devis, selon le besoin : matériel, fiches de paie, nombre de jours et d'heures travaillés, nombre de Soignants employés. Le contrat est passé entre le Client et le prestataire ; Mission n'y est pas partie et n'en répond pas. La mise en relation reste due à Mission.
+
+Chaque prestataire partenaire signe avec Mission une convention de partenariat et adhère à la charte. <span class="mark mark-decider"><span class="mark-label">À décider</span> un prestataire partenaire verse-t-il quelque chose à Mission pour les clients apportés ? Si oui, à indiquer au Client, et selon les mêmes règles pour tous.</span>
+
+## 6. Facturation et paiement
+
+Mission facture les mises en relation <span class="mark mark-decider"><span class="mark-label">À décider</span> à chaque acceptation, ou une fois par mois</span>. Les factures sont électroniques <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> calendrier de la facturation électronique obligatoire et plateforme à choisir</span>.
+
+Elles se paient à <span class="mark mark-decider"><span class="mark-label">À décider</span> 30</span> jours date de facture, la loi interdisant de dépasser 60 jours (article L. 441-10 du code de commerce), par virement <span class="mark mark-decider"><span class="mark-label">À décider</span> ou prélèvement, ou carte</span>. Aucun escompte pour paiement anticipé.
+
+En cas de retard, des pénalités courent de plein droit au taux de <span class="mark mark-decider"><span class="mark-label">À décider</span> au moins trois fois le taux d'intérêt légal</span>, plus une indemnité forfaitaire de 40 euros pour frais de recouvrement (article D. 441-5 du code de commerce). Huit jours après une relance restée sans effet, Mission peut suspendre l'accès du Client à MissionAdmin jusqu'au paiement.
+
+## 7. Durée et résiliation
+
+Le contrat est conclu pour une durée indéterminée. Chaque partie peut y mettre fin à tout moment par écrit, avec un préavis de <span class="mark mark-decider"><span class="mark-label">À décider</span> un mois</span>. Les mises en relation déjà faites restent dues.
+
+Si l'une des parties manque gravement à ses obligations et n'y remédie pas dans les 30 jours d'une mise en demeure, l'autre peut résilier sans préavis. C'est le cas notamment d'un impayé, d'une Mission illicite, d'une attestation URSSAF due et non fournie, ou d'un contournement de la Plateforme.
+
+À la fin du contrat, l'accès à MissionAdmin est fermé. Le Client peut exporter ses données dans les 30 jours qui précèdent. Ses Missions à venir sont retirées et les Soignants qui y avaient candidaté sont prévenus.
+
+## 8. Engagements de Mission
+
+Mission donne accès à la Plateforme et la maintient, avec une obligation de moyens. Elle prévient le Client des coupures programmées. Elle vérifie les profils des Soignants comme le décrivent les CGU (numéro RPPS et spécialité, dans l'annuaire public). Elle répond aux demandes de support <span class="mark mark-decider"><span class="mark-label">À décider</span> par quel canal et sous quel délai</span>. Elle ne garantit ni un nombre de Candidatures, ni que chaque Mission sera pourvue.
+
+## 9. Engagements du Client
+
+Le Client paie à l'échéance. Il publie des Missions réelles et exactes, sans aucune donnée de patient ni donnée de santé. Avant chaque Mission, il vérifie lui-même le diplôme, l'autorisation d'exercer et l'assurance du Soignant retenu. Il le fait salarier, directement ou par son prestataire : contrat de travail écrit, déclaration préalable à l'embauche, salaire, durées de travail et de repos, déclarations sociales. Il ne lui impose jamais un statut d'indépendant ni une facturation d'honoraires. Il en assume les obligations sociales et fiscales, y compris l'obligation de vigilance des articles L. 8222-1 et suivants du code du travail. Il reste responsable du dispositif médical et de secours de ses événements (la présence d'un médecin ne remplace pas un dispositif prévisionnel de secours obligatoire), garde ses accès confidentiels et retire ceux qui ne servent plus. Il prévient les Soignants s'il modifie ou annule une Mission.
+
+## 10. Données personnelles
+
+Chaque partie respecte le RGPD et la loi Informatique et Libertés.
+
+Mission est responsable des traitements liés aux comptes des Soignants, à la vérification des profils et au fonctionnement de la Plateforme. Le Client est responsable de ce qu'il fait des données des Soignants reçues avec une Candidature (sélection, contrat, paie, organisation) : il ne s'en sert que pour cela, en limite l'accès et ne les garde pas plus que nécessaire.
+
+Pour les données que le Client saisit lui-même dans MissionAdmin pour son compte, Mission agit comme sous-traitant, sur ses instructions, dans les conditions d'un accord de traitement de données annexé (article 28 du RGPD). <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> périmètre et rédaction de cet accord.</span>
+
+La Plateforme n'est pas faite pour des données de santé et n'est pas hébergée chez un hébergeur certifié HDS. Les données restent dans l'Union européenne (Supabase, Paris). En cas de fuite touchant les données du Client, Mission le prévient au plus tard 48 heures après l'avoir découverte.
+
+## 11. Responsabilité
+
+Mission ne répond pas de l'exécution des Missions, de la qualité des actes des Soignants, ni des contrats et obligations sociales entre le Client, ses prestataires et les Soignants.
+
+Sa responsabilité est limitée aux dommages directs et plafonnée au montant HT payé par le Client sur les 12 derniers mois <span class="mark mark-decider"><span class="mark-label">À décider</span> plafond. À VÉRIFIER : validité au regard des articles 1170 et 1171 du code civil et L. 442-1 du code de commerce</span>. Elle ne couvre pas les pertes indirectes, comme un manque à gagner. Ces limites ne s'appliquent pas en cas de faute lourde ou intentionnelle, ni de dommage corporel.
+
+Le Client garantit Mission contre toute réclamation liée à l'organisation ou au déroulement d'une Mission, ou à ses obligations d'employeur, qu'elle vienne d'un Soignant, d'un organisme social ou d'un participant à l'événement.
+
+Mission est assurée en responsabilité civile professionnelle <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> contrat à souscrire ou existant</span>.
+
+## 12. Force majeure
+
+Aucune partie ne répond d'un manquement dû à un cas de force majeure (article 1218 du code civil). Au-delà de 60 jours d'empêchement, chacune peut résilier sans indemnité.
+
+## 13. Propriété intellectuelle
+
+Mission reste propriétaire de la Plateforme et de ses évolutions, y compris celles faites à la demande du Client. Le Client reçoit un droit d'usage personnel pour la durée du contrat. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> la cession écrite du code à Mission doit être signée avant.</span> Le Client garde ses contenus et ses marques. Sauf refus écrit, Mission peut citer son nom comme référence <span class="mark mark-decider"><span class="mark-label">À décider</span></span>.
+
+## 14. Confidentialité
+
+Chaque partie garde pour elle les informations non publiques de l'autre (prix négociés, données, organisation), pendant le contrat et trois ans après.
+
+## 15. Modifications
+
+Mission peut modifier ces CGV. La nouvelle version s'applique aux Commandes passées ensuite et, pour les contrats en cours, un mois après que le Client en a été informé <span class="mark mark-decider"><span class="mark-label">À décider</span></span>.
+
+## 16. Droit applicable et litiges
+
+Ces CGV relèvent du droit français. Les parties cherchent d'abord un accord à l'amiable pendant 30 jours. À défaut, le litige est porté devant le tribunal de commerce de Nîmes <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> valable seulement si le Client est commerçant</span>. Si une clause est annulée, les autres restent valables.
+
+
+Annexes à prévoir : la grille de prix <span class="mark mark-decider"><span class="mark-label">À décider</span></span>, l'accord de traitement de données, la charte de Mission pour tous les employeurs, organisateurs comme prestataires (décidée le 30/11/2026, à rédiger), un modèle de contrat de travail mis à la disposition des Clients <span class="mark mark-decider"><span class="mark-label">À décider</span></span>, la procédure de vérification des Soignants.

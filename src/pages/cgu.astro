@@ -1,0 +1,20 @@
+---
+import LegalDraft from "../components/LegalDraft.astro";
+import { Content, getHeadings } from "../legal/cgu.md";
+import data from "../legal/a-decider.json";
+
+const info = data.docs.cgu;
+const toc = getHeadings().filter((h) => h.depth === 2);
+---
+
+<LegalDraft
+  active="cgu"
+  eyebrow={`Projet CGU · ${data.version}`}
+  title={info.titre.replace(" de Mission", "")}
+  toc={toc}
+  meta={[`Version ${data.version} du ${data.date}`, `Entrée en vigueur : ${info.entreeEnVigueur}`, `${info.nbDecider} points à décider`]}
+>
+  <article class="legal-prose rounded-[2rem] border border-mission-line bg-white px-6 py-8 shadow-sm sm:px-12 sm:py-12 print:border-0 print:p-0 print:shadow-none">
+    <Content />
+  </article>
+</LegalDraft>
