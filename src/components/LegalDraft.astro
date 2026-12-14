@@ -67,6 +67,11 @@ const onglets: { id: Onglet; label: string; href: string; badge?: number }[] = [
             Version de travail {data.version} du {data.date}, en discussion entre les associés de Mission et pas encore relue
             par un juriste. Elle n'engage ni Mission ni ses utilisateurs et sera modifiée avant publication.
           </p>
+          {active !== "decider" && (
+            <a class="mt-3 inline-flex items-center gap-1 text-sm font-semibold text-mission-primary hover:text-white print:hidden" href="/cgu-cgv-a-decider">
+              Voir les points encore à décider →
+            </a>
+          )}
         </div>
       </aside>
 
