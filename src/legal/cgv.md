@@ -34,7 +34,7 @@ Le Client ne doit pas contourner la Plateforme : engager directement, pour la m�
 
 ## 5. Passer par un prestataire partenaire
 
-Si le Client ne peut pas ou ne veut pas employer lui-même les Soignants, Mission lui propose un prestataire partenaire présent dans sa région. Le premier est Médicale Assistance ; d'autres rejoindront le réseau pour couvrir le reste du territoire. La liste à jour est disponible sur demande <span class="mark mark-decider"><span class="mark-label">À décider</span> ou publiée sur mission.ovh</span>.
+Si le Client ne peut pas ou ne veut pas employer lui-même les Soignants, Mission lui propose ses prestataires partenaires. Le premier est Médicale Assistance ; d'autres rejoindront le réseau, et le Client choisit librement parmi eux. La liste à jour est disponible sur demande <span class="mark mark-decider"><span class="mark-label">À décider</span> ou publiée sur mission.ovh</span>.
 
 Le prestataire établit son propre devis, selon le besoin : matériel, fiches de paie, nombre de jours et d'heures travaillés, nombre de Soignants employés. Le contrat est passé entre le Client et le prestataire ; Mission n'y est pas partie et n'en répond pas. La mise en relation reste due à Mission.
 
