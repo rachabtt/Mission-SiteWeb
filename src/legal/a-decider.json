@@ -1,19 +1,34 @@
 {
-  "version": "v0.2",
+  "version": "v0.3",
   "date": "14 décembre 2026",
   "docs": {
     "cgu": {
       "titre": "Conditions générales d’utilisation de Mission",
       "entreeEnVigueur": "à décider",
-      "nbDecider": 6,
-      "nbVerifier": 7
+      "nbDecider": 3,
+      "nbVerifier": 8
     },
     "cgv": {
       "titre": "Conditions générales de vente de Mission",
       "entreeEnVigueur": "à décider",
-      "nbDecider": 19,
+      "nbDecider": 18,
       "nbVerifier": 8
     }
+  },
+  "decide": {
+    "titre": "Décidé le 14/12",
+    "items": [
+      "Tous les soignants sont salariés, y compris ceux qui exercent en libéral : aucun honoraire sur les Missions.",
+      "Un profil non vérifié ne peut pas candidater.",
+      "Mission peut demander aux soignants leurs justificatifs : inscription à l’ordre, RPPS ou ADELI, diplôme, bulletin de salaire. Ils seront rangés dans MissionAdmin.",
+      "Trois désistements d’un soignant, ou trois annulations d’un organisateur, en moins de six mois : suspension puis suppression du compte. Plus largement, tout manquement aux conditions peut y conduire.",
+      "L’attestation URSSAF peut être demandée une fois par an, à tout moment ; sans réponse après deux demandes dans le même mois, suspension puis suppression.",
+      "Mission peut contrôler par sondage une mission pourvue pour vérifier que les CGU et CGV sont respectées.",
+      "Prix : 9 % du montant de la mission, payés par l’organisateur en plus de la rémunération du soignant, seulement si la mission est pourvue ; majoration en cas d’urgence ; frais de mise en ligne fixes quand Mission publie ; publication gratuite, mais contrôlée, quand l’organisateur publie lui-même ; abonnement avec des publications incluses.",
+      "Préavis d’un mois pour tout changement de prix ou de taux.",
+      "Liste des prestataires partenaires disponible sur demande ; chaque partenaire verse une commission d’apporteur d’affaires à Mission.",
+      "Clause de disponibilité : « Mission met tout en œuvre pour que la Plateforme fonctionne »."
+    ]
   },
   "sujets": [
     {
@@ -24,23 +39,23 @@
           "article": 4
         }
       ],
-      "question": "Combien coûte une mise en relation, et sur quelle base la compte-t-on ?",
-      "texte": "La proposition : un prix fixe, payé par l’organisateur, soit par soignant retenu, soit par mission pourvue. Le montant reste à fixer. L’organisateur qui ne veut pas employer lui-même est orienté vers un prestataire partenaire, qui établit son propre devis selon le matériel, les fiches de paie, les jours et heures, le nombre de médecins. La version de Stéphane part sur une autre logique, un accès gratuit puis des abonnements. Il faut choisir. Viennent ensuite une éventuelle offre de lancement et un tarif pour les gros volumes."
+      "question": "Sur quoi calcule-t-on les 9 %, et combien coûtent le reste des offres ?",
+      "texte": "L’assiette d’abord : la rémunération brute du soignant ou le coût total pour l’employeur, ce qui ne donne pas du tout le même chiffre. Il faut ensuite fixer la majoration d’urgence et le délai à partir duquel une mission devient urgente, le montant des frais de mise en ligne, et le contenu de l’abonnement. Les notes parlent de cinq publications incluses et d’un « intéressement sur le pourcentage » sans préciser si le taux baisse pour les abonnés. Avant de chiffrer, la réunion a prévu de regarder les tarifs et les conditions de plateformes comparables, comme Brigad, Hellowork ou leboncoin."
     },
     {
-      "titre": "Les désistements",
+      "titre": "Les justificatifs et les données",
       "refs": [
         {
           "doc": "cgu",
-          "article": 6
+          "article": 5
         },
         {
-          "doc": "cgv",
-          "article": 4
+          "doc": "cgu",
+          "article": 11
         }
       ],
-      "question": "Que fait-on quand un soignant retenu se désiste, ou qu’un organisateur annule ?",
-      "texte": "Pour le salaire et le préavis, le contrat de travail s’applique et Mission n’a pas à s’en mêler. Notre part est plus étroite : rembourser la mise en relation par un avoir, ou trouver un remplaçant sans frais. Il faut aussi dire à partir de combien d’abandons on suspend un compte."
+      "question": "Combien de temps garde-t-on les justificatifs des soignants ?",
+      "texte": "La finalité est claire : vérifier les capacités professionnelles, sans aucune communication à des tiers. Restent la durée de conservation et la question d’un renouvellement annuel de l’accord, par un mail à la date anniversaire. Le bulletin de salaire contient le salaire et le numéro de sécurité sociale : le juriste devra dire si c’est proportionné, ou si une attestation d’employeur suffit. Côté outil, il faut prévoir le dépôt des justificatifs dans MissionAdmin."
     },
     {
       "titre": "Les prestataires partenaires",
@@ -50,34 +65,14 @@
           "article": 5
         }
       ],
-      "question": "Sur quels critères un prestataire entre-t-il dans le réseau ?",
-      "texte": "Médicale Assistance est le premier, pas le seul. MA ne peut pas tout assurer, et plusieurs prestataires ouvrent le jeu : l’organisateur compare et choisit. C’est aussi la suite logique de la décision du 30/11 de ne garder aucun lien privilégié. Deux questions restent ouvertes : un partenaire reverse-t-il quelque chose à Mission pour les clients apportés, et publie-t-on la liste sur le site ? Il faut enfin quelqu’un pour démarcher les premiers partenaires."
+      "question": "Quel taux de commission d’apporteur d’affaires, et qui entre dans le réseau ?",
+      "texte": "Le principe est acquis : Médicale Assistance est le premier partenaire, pas le seul, et chacun verse une commission à Mission pour les clients apportés. Il reste à fixer le montant, identique pour tous, les critères d’entrée et la personne qui démarche les premiers partenaires."
     },
     {
-      "titre": "L’attestation URSSAF",
-      "refs": [
-        {
-          "doc": "cgu",
-          "article": 7
-        },
-        {
-          "doc": "cgv",
-          "article": 3
-        }
-      ],
-      "question": "Quand la demande-t-on, et qui la contrôle ?",
-      "texte": "Elle vaut pour tout employeur, organisateur comme prestataire. Les CGV proposent de la demander à l’inscription, puis tous les six mois. Personne n’est encore désigné pour la vérifier, et on n’a pas décidé de ce qui se passe quand elle manque."
-    },
-    {
-      "titre": "Les profils non vérifiés",
-      "refs": [
-        {
-          "doc": "cgu",
-          "article": 5
-        }
-      ],
-      "question": "Un soignant peut-il candidater avant que son numéro RPPS soit contrôlé ?",
-      "texte": "Le laisser faire accélère le démarrage. L’en empêcher rassure l’organisateur, mais chaque nouvel inscrit attend que l’équipe ait fait la vérification."
+      "titre": "Le label Mission",
+      "refs": [],
+      "question": "Que garantit un label Mission, et à qui s’adresse-t-il ?",
+      "texte": "Les notes disent seulement « à travailler ». Il faudra préciser s’il distingue des organisateurs, des prestataires ou des événements, et sur quels critères."
     },
     {
       "titre": "Le périmètre",
@@ -106,15 +101,11 @@
           "article": 6
         }
       ],
-      "texte": "Délai (30 jours proposés, 60 au plus selon la loi), moyen (virement, prélèvement ou carte), facture à chaque mise en relation ou une fois par mois, taux des pénalités de retard (au moins trois fois le taux légal)."
+      "texte": "Délai (30 jours proposés, 60 au plus selon la loi), moyen (virement, prélèvement ou carte), facture à chaque mission ou une fois par mois, taux des pénalités de retard (au moins trois fois le taux légal)."
     },
     {
       "theme": "Préavis",
       "refs": [
-        {
-          "doc": "cgv",
-          "article": 4
-        },
         {
           "doc": "cgv",
           "article": 7
@@ -128,7 +119,7 @@
           "article": 14
         }
       ],
-      "texte": "Un mois proposé pour résilier, pour changer un prix et pour une nouvelle version des CGV ; quinze jours pour une nouvelle version des CGU."
+      "texte": "Un mois proposé pour résilier et pour une nouvelle version des CGV ; quinze jours pour une nouvelle version des CGU."
     },
     {
       "theme": "Responsabilité",
@@ -149,16 +140,6 @@
         }
       ],
       "texte": "Par quel canal, et sous quel délai."
-    },
-    {
-      "theme": "Justificatifs",
-      "refs": [
-        {
-          "doc": "cgu",
-          "article": 5
-        }
-      ],
-      "texte": "Les soignants les envoient dans l’app ou par e-mail ; durée de conservation à fixer."
     },
     {
       "theme": "Suppression du compte",
@@ -198,27 +179,9 @@
   "decisions": [
     {
       "doc": "cgu",
-      "article": "5. Inscription",
-      "index": 4,
-      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> un profil non vérifié peut-il candidater ?</span>"
-    },
-    {
-      "doc": "cgu",
-      "article": "5. Inscription",
-      "index": 4,
-      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> envoi des justificatifs dans l’application ou par e-mail, et durée de conservation ; la politique de confidentialité devra être mise à jour en conséquence.</span>"
-    },
-    {
-      "doc": "cgu",
-      "article": "6. Fonctionnement",
-      "index": 5,
-      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> conséquences sur le compte d’un Soignant qui se désiste souvent, ou d’un Organisateur qui annule souvent.</span>"
-    },
-    {
-      "doc": "cgu",
-      "article": "7. Obligations des utilisateurs",
-      "index": 6,
-      "html": "Celui qui emploie fournit à Mission son attestation de vigilance URSSAF à jour, qui prouve qu’il déclare bien ses salariés <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à quel moment, à quelle fréquence ; à préciser dans la charte</span>."
+      "article": "11. Données personnelles",
+      "index": 10,
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> durée de conservation ; faut-il redemander l’accord chaque année ?</span>"
     },
     {
       "doc": "cgu",
@@ -240,51 +203,39 @@
     },
     {
       "doc": "cgv",
-      "article": "3. Rôle de Mission",
-      "index": 2,
-      "html": "Il transmet alors à Mission son attestation de vigilance URSSAF à jour <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à l’inscription, puis tous les six mois ?</span>."
+      "article": "4. Le service et son prix",
+      "index": 3,
+      "html": "L’Équipe Mission publie les Missions pour le Client, contre des frais de mise en ligne fixes de <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> montant</span> euros HT par Mission."
     },
     {
       "doc": "cgv",
       "article": "4. Le service et son prix",
       "index": 3,
-      "html": "Le Client paie une mise en relation, au prix de <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span> euros HT."
+      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> assiette des 9 %, rémunération brute du Soignant ou coût employeur.</span>"
     },
     {
       "doc": "cgv",
       "article": "4. Le service et son prix",
       "index": 3,
-      "html": "Elle est due pour chaque <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> Soignant retenu, ou Mission pourvue</span>, au moment où le Client accepte la Candidature dans la Plateforme."
+      "html": "Pour un besoin urgent, une majoration s’ajoute <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> taux, et délai en deçà duquel la Mission est urgente</span>."
     },
     {
       "doc": "cgv",
       "article": "4. Le service et son prix",
       "index": 3,
-      "html": "Restent à fixer : <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span></span> un éventuel tarif dégressif ou forfait pour les gros volumes, une offre de lancement (la première mise en relation offerte, par exemple), et ce qui se passe quand un Soignant retenu se désiste (avoir ou remplacement sans frais)."
-    },
-    {
-      "doc": "cgv",
-      "article": "4. Le service et son prix",
-      "index": 3,
-      "html": "Le nouveau prix s’applique aux mises en relation faites après l’avoir annoncé au Client <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> avec quel préavis ; un mois ?</span>."
+      "html": "L’abonnement comprend un nombre de publications faites par Mission sans frais de mise en ligne <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> 5 par mois ?</span> ; les frais de service restent dus sur les Missions pourvues <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> prix de l’abonnement, et taux des frais de service pour les abonnés</span>."
     },
     {
       "doc": "cgv",
       "article": "5. Passer par un prestataire partenaire",
       "index": 4,
-      "html": "La liste à jour est disponible sur demande <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> ou publiée sur mission.ovh</span>."
-    },
-    {
-      "doc": "cgv",
-      "article": "5. Passer par un prestataire partenaire",
-      "index": 4,
-      "html": "<span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> un prestataire partenaire verse-t-il quelque chose à Mission pour les clients apportés ? Si oui, à indiquer au Client, et selon les mêmes règles pour tous.</span>"
+      "html": "Il verse à Mission une commission d’apporteur d’affaires pour les clients qu’elle lui apporte, selon les mêmes règles pour tous les partenaires <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> montant ou taux</span>."
     },
     {
       "doc": "cgv",
       "article": "6. Facturation et paiement",
       "index": 5,
-      "html": "Mission facture les mises en relation <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à chaque acceptation, ou une fois par mois</span>."
+      "html": "Mission facture les frais de mise en ligne, les frais de service et l’abonnement <span class=\"mark mark-decider\"><span class=\"mark-label\">À décider</span> à chaque Mission, ou une fois par mois</span>."
     },
     {
       "doc": "cgv",

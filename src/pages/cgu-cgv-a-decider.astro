@@ -11,6 +11,7 @@ const slugs: Record<string, string[]> = {
 const lien = (doc: string, article: number) => `/${doc}#${slugs[doc][article - 1] ?? ""}`;
 
 const toc = [
+  ...(data.decide ? [{ slug: "decide", text: data.decide.titre }] : []),
   ...data.sujets.map((s, i) => ({ slug: `sujet-${i + 1}`, text: s.titre })),
   { slug: "autres-blancs", text: "Les autres blancs" },
 ];
@@ -20,9 +21,25 @@ const toc = [
   active="decider"
   eyebrow={`CGU et CGV · ${data.version}`}
   title="Points à décider"
-  intro={`Les CGU laissent ${data.docs.cgu.nbDecider} blancs et les CGV ${data.docs.cgv.nbDecider}. Plusieurs portent sur la même question : on les regroupe ici en ${data.sujets.length} sujets à trancher en réunion, puis ${data.autres.length} réglages plus courts. Chaque point renvoie aux articles concernés.`}
+  intro={`Les CGU laissent ${data.docs.cgu.nbDecider} blancs et les CGV ${data.docs.cgv.nbDecider}. Plusieurs portent sur la même question : on les regroupe ici en ${data.sujets.length} sujets à trancher, puis ${data.autres.length} réglages plus courts. Ce qui a été décidé en réunion est rappelé en tête. Chaque point renvoie aux articles concernés.`}
   toc={toc}
 >
+  {data.decide && (
+    <section id="decide" class="mb-10 scroll-mt-28 rounded-[2rem] border border-mission-line bg-mission-tint/60 p-6 sm:p-10">
+      <h2 class="text-2xl font-semibold tracking-tight text-mission-text">{data.decide.titre}</h2>
+      <p class="mt-2 leading-7 text-mission-muted">Déjà intégré aux textes.</p>
+      <ul class="mt-6 grid gap-x-10 gap-y-4 md:grid-cols-2">
+        {data.decide.items.map((it) => (
+          <li class="flex gap-3 leading-7 text-mission-text/85">
+            <span class="mt-1.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-mission-dark text-[0.65rem] font-bold text-white" aria-hidden="true">✓</span>
+            <span>{it}</span>
+          </li>
+        ))}
+      </ul>
+    </section>
+  )}
+
+  <h2 class="mb-5 text-2xl font-semibold tracking-tight text-mission-text">Reste à trancher</h2>
   <div class="grid gap-5">
     {data.sujets.map((s, i) => (
       <article id={`sujet-${i + 1}`} class="scroll-mt-28 rounded-[2rem] border border-mission-line bg-white p-6 shadow-sm sm:p-10">

@@ -28,17 +28,17 @@ Pour créer un compte, l'utilisateur coche une case d'acceptation distincte de c
 
 Mission met en relation des Organisateurs et des Soignants. Elle n'emploie aucun Soignant, et ne le fera pas : elle n'est ni employeur, ni entreprise de travail temporaire, ni établissement de santé. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> qualification de l'activité au regard du code du travail.</span>
 
-**Le Soignant qui assure une Mission est toujours salarié.** Ni statut d'indépendant, ni simple défraiement : c'est une condition pour utiliser la Plateforme. Son employeur est soit l'Organisateur lui-même, soit un prestataire choisi par l'Organisateur, par exemple l'un des prestataires partenaires de Mission. Le contrat de travail est conclu sans Mission. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> cas des Soignants exerçant à titre libéral, et des bénévoles d'associations.</span>
+**Le Soignant qui assure une Mission est toujours salarié.** Ni statut d'indépendant, ni simple défraiement : c'est une condition pour utiliser la Plateforme. Son employeur est soit l'Organisateur lui-même, soit un prestataire choisi par l'Organisateur, par exemple l'un des prestataires partenaires de Mission. Le contrat de travail est conclu sans Mission. Un Soignant qui exerce par ailleurs en libéral est lui aussi salarié pour ses Missions et n'y facture aucun honoraire. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> cas des bénévoles d'associations.</span>
 
 Mission ne donne aucune consigne sur l'exécution des Missions et n'intervient jamais dans les décisions médicales. Le Soignant exerce en toute indépendance, selon sa déontologie. Mission ne promet pas qu'une Mission trouvera preneur, ni qu'un Soignant obtiendra une Mission.
 
 ## 5. Inscription
 
-Le Soignant s'inscrit depuis l'application. Il donne son adresse e-mail, un mot de passe, ses nom et prénom, son téléphone, sa spécialité et son numéro RPPS. Il doit être majeur et autorisé à exercer en France.
+Le Soignant s'inscrit depuis l'application. Il donne son adresse e-mail, un mot de passe, ses nom et prénom, son téléphone, sa spécialité et son numéro RPPS ou ADELI. Il doit être majeur et autorisé à exercer en France.
 
-L'Équipe Mission vérifie ensuite le numéro RPPS et la spécialité dans l'annuaire public des professionnels de santé. Tant que ce n'est pas fait, le profil apparaît comme « non vérifié » aux Organisateurs. <span class="mark mark-decider"><span class="mark-label">À décider</span> un profil non vérifié peut-il candidater ?</span> Cette vérification est une précaution, pas une garantie : l'Organisateur reste tenu de faire ses propres contrôles avant une Mission.
+L'Équipe Mission vérifie ensuite ce numéro et la spécialité dans l'annuaire public des professionnels de santé. **Tant que ce n'est pas fait, le profil reste « non vérifié » et le Soignant ne peut pas candidater.** Cette vérification est une précaution, pas une garantie : l'Organisateur reste tenu de faire ses propres contrôles avant une Mission.
 
-Mission peut aussi demander au Soignant une copie de son diplôme ou une attestation d'inscription à l'ordre. Elle ne demande une pièce d'identité qu'en cas de doute sérieux sur l'identité. Ces documents ne sont vus que par l'Équipe Mission et ne sont jamais transmis aux Organisateurs. <span class="mark mark-decider"><span class="mark-label">À décider</span> envoi des justificatifs dans l'application ou par e-mail, et durée de conservation ; la politique de confidentialité devra être mise à jour en conséquence.</span>
+Pour vérifier ses capacités professionnelles, Mission peut demander au Soignant, à l'inscription puis à tout moment, ses justificatifs : attestation d'inscription à l'ordre, numéro RPPS ou ADELI, diplôme, et un bulletin de salaire récent qui montre qu'il est salarié. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> la demande d'un bulletin de salaire est-elle proportionnée ? Une attestation d'employeur suffirait peut-être.</span> Elle ne demande une pièce d'identité qu'en cas de doute sérieux. Ces justificatifs ne sont vus que par l'Équipe Mission et ne sont jamais transmis aux Organisateurs ni à aucun tiers (article 11).
 
 L'Organisateur indique sa dénomination, sa forme juridique, son adresse, son numéro SIREN ou SIRET et le nom de la personne qui le représente. Mission peut lui demander de quoi vérifier que sa structure existe. Il reçoit ses accès à MissionAdmin quand il souscrit une offre, dans les conditions des CGV. Il désigne les personnes qui l'utilisent en son nom, ainsi que ses Responsables de lieu, et répond de leur usage.
 
@@ -46,13 +46,13 @@ Chaque compte est personnel. Son titulaire garde ses identifiants pour lui et si
 
 ## 6. Fonctionnement
 
-L'Organisateur publie ses Missions dans MissionAdmin : nature de l'événement, lieu, date, horaires, spécialités recherchées, nombre de postes, rémunération indicative, conditions matérielles, repas, hébergement et déplacement s'ils sont prévus, description. Il est seul responsable de ce qu'il publie.
+Les Missions sont publiées par l'Équipe Mission pour le compte de l'Organisateur, ou par l'Organisateur lui-même lorsque l'outil de publication le permettra ; Mission contrôle alors chaque annonce avant sa mise en ligne. Une Mission indique : nature de l'événement, lieu, date, horaires, spécialités recherchées, nombre de postes, rémunération indicative, conditions matérielles, repas, hébergement et déplacement s'ils sont prévus, description. L'Organisateur est seul responsable de l'exactitude de ces informations.
 
 Le Soignant consulte les Missions (liste, carte, filtres) et candidate. Une Candidature n'engage personne. L'Organisateur, ou le Responsable de lieu pour ses lieux, l'accepte ou la refuse, et le Soignant est prévenu par notification. Une Mission est pourvue quand tous les postes sont occupés, ou quand l'Organisateur indique l'avoir pourvue par un autre moyen.
 
 Une fois la Candidature acceptée, l'Organisateur, ou son prestataire, et le Soignant règlent directement le contrat, les horaires définitifs, le matériel et la rémunération. La rémunération affichée dans l'application reste indicative.
 
-Si une Mission est modifiée ou annulée après acceptation, l'Organisateur et le Soignant se préviennent directement. Les conséquences (rémunération, préavis, indemnité) relèvent du contrat de travail et de la loi, pas de Mission. <span class="mark mark-decider"><span class="mark-label">À décider</span> conséquences sur le compte d'un Soignant qui se désiste souvent, ou d'un Organisateur qui annule souvent.</span>
+Si une Mission est modifiée ou annulée après acceptation, l'Organisateur et le Soignant se préviennent directement. Les conséquences (rémunération, préavis, indemnité) relèvent du contrat de travail et de la loi, pas de Mission. En revanche, **trois désistements d'un Soignant, ou trois annulations d'un Organisateur, en moins de six mois** entraînent la suspension puis la suppression du compte (article 13).
 
 Les notifications ne partent que si l'utilisateur les a autorisées dans les réglages de son appareil.
 
@@ -64,15 +64,15 @@ Une règle passe avant les autres : **aucune donnée de patient ni aucune donné
 
 Le Soignant accepte d'être salarié pour chaque Mission et s'engage à détenir les diplômes, l'inscription à l'ordre et l'autorisation d'exercer qui correspondent aux Missions auxquelles il candidate. Il doit être couvert par une assurance de responsabilité civile professionnelle et pouvoir le prouver. Il respecte sa déontologie et ses obligations sociales et fiscales. S'il ne peut pas assurer une Mission acceptée, il prévient l'Organisateur au plus vite.
 
-L'Organisateur publie des Missions réelles et décrites honnêtement. Avant chaque Mission, il vérifie lui-même les qualifications, l'autorisation d'exercer et l'assurance du Soignant retenu. Il fait salarier chaque Soignant retenu, par lui-même ou par son prestataire : contrat de travail écrit, déclaration préalable à l'embauche, salaire, durées de travail et de repos, déclarations sociales. Il ne peut lui imposer ni un statut d'indépendant, ni une facturation d'honoraires à la place d'un contrat de travail. Celui qui emploie fournit à Mission son attestation de vigilance URSSAF à jour, qui prouve qu'il déclare bien ses salariés <span class="mark mark-decider"><span class="mark-label">À décider</span> à quel moment, à quelle fréquence ; à préciser dans la charte</span>. Il reste responsable de l'organisation médicale de son événement : évaluer les besoins, dimensionner le dispositif, fournir les locaux et le matériel, se coordonner avec les secours. La présence d'un médecin ne remplace pas un dispositif prévisionnel de secours quand la réglementation l'impose.
+L'Organisateur publie des Missions réelles et décrites honnêtement. Avant chaque Mission, il vérifie lui-même les qualifications, l'autorisation d'exercer et l'assurance du Soignant retenu. Il fait salarier chaque Soignant retenu, par lui-même ou par son prestataire : contrat de travail écrit, déclaration préalable à l'embauche, salaire, durées de travail et de repos, déclarations sociales. Il ne peut lui imposer ni un statut d'indépendant, ni une facturation d'honoraires à la place d'un contrat de travail. Celui qui emploie fournit à Mission son attestation de vigilance URSSAF à jour, qui prouve qu'il déclare bien ses salariés. Mission peut la lui demander une fois par an, à tout moment ; sans réponse après deux demandes dans le même mois, le compte est suspendu puis supprimé. Mission peut aussi contrôler par sondage une Mission pourvue : l'Organisateur lui montre alors que le Soignant a bien été salarié. Il reste responsable de l'organisation médicale de son événement : évaluer les besoins, dimensionner le dispositif, fournir les locaux et le matériel, se coordonner avec les secours. La présence d'un médecin ne remplace pas un dispositif prévisionnel de secours quand la réglementation l'impose.
 
 ## 8. Gratuité pour les Soignants
 
-L'application est gratuite pour les Soignants. Mission ne prend aucune commission sur leur rémunération.
+L'application est gratuite pour les Soignants. Les frais de service de Mission sont payés par l'Organisateur, en plus de la rémunération : rien n'est prélevé sur ce que touche le Soignant.
 
 ## 9. Responsabilité
 
-Mission fait de son mieux pour que la Plateforme fonctionne sans interruption, sans pouvoir le garantir (obligation de moyens). Des coupures sont possibles pour maintenance ou en cas de force majeure.
+Mission met tout en œuvre pour que la Plateforme fonctionne sans interruption, sans pouvoir le garantir (obligation de moyens). Des coupures sont possibles pour maintenance ou en cas de force majeure.
 
 Mission ne répond pas de l'exécution des Missions, de leur annulation ni de leurs suites, médicales ou autres. Elle ne répond pas non plus des contrats et des paiements entre Organisateurs, prestataires et Soignants, ni de l'exactitude de ce que les utilisateurs publient. Chaque Soignant reste responsable de son exercice ; chaque Organisateur, de la couverture médicale de son événement.
 
@@ -85,6 +85,8 @@ Un contenu ou un comportement contraire à ces conditions peut être signalé à
 ## 11. Données personnelles
 
 Mission traite les données des utilisateurs selon le RGPD et la loi Informatique et Libertés. Le détail (données collectées, raisons, destinataires, durées de conservation, droits) figure dans la politique de confidentialité, sur mission.ovh/confidentialite et dans l'application. Elle fait partie de ces conditions.
+
+Les justificatifs du Soignant (article 5) servent uniquement à vérifier ses capacités professionnelles. Ils ne sont ni publiés ni communiqués à des tiers. Mission garde la trace de l'accord du Soignant et pourra lui redemander ses justificatifs. <span class="mark mark-decider"><span class="mark-label">À décider</span> durée de conservation ; faut-il redemander l'accord chaque année ?</span>
 
 La Plateforme ne traite aucune donnée de santé. Le numéro RPPS et la spécialité sont des données professionnelles. Si un service futur devait traiter des données de santé, il serait hébergé chez un hébergeur certifié HDS et les utilisateurs en seraient informés avant.
 
@@ -102,7 +104,7 @@ Ces conditions s'appliquent tant que le compte existe.
 
 L'utilisateur peut supprimer son compte quand il le souhaite <span class="mark mark-decider"><span class="mark-label">À décider</span> depuis l'application, comme l'exigent l'App Store et Google Play, ou par e-mail</span>. La suppression intervient sous 30 jours et ses Candidatures en cours sont annulées.
 
-Mission peut suspendre ou supprimer un compte si les informations sont fausses ou périmées, si le Soignant perd son droit d'exercer, si un Organisateur ne respecte pas le salariat obligatoire, en cas de document falsifié, de manquement grave ou répété, de fraude, ou d'inactivité depuis plus de 3 ans. Elle prévient d'abord l'utilisateur et, sauf urgence, lui laisse le temps de s'expliquer.
+**Le non-respect de ces conditions entraîne la suspension puis la suppression du compte.** C'est le cas notamment si les informations sont fausses ou périmées, si le Soignant perd son droit d'exercer, si un Organisateur ne respecte pas le salariat obligatoire, après trois désistements ou annulations en moins de six mois, si un justificatif ou l'attestation URSSAF n'est pas fourni après deux demandes dans le même mois, en cas de document falsifié, de fraude, ou d'inactivité depuis plus de 3 ans. Elle prévient d'abord l'utilisateur et, sauf urgence, lui laisse le temps de s'expliquer.
 
 Les accès des personnes désignées par un Organisateur prennent fin avec son contrat, ou plus tôt à sa demande.
 

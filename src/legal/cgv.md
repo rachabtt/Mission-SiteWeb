@@ -12,37 +12,39 @@ Le Client accepte aussi les conditions générales d'utilisation (CGU) et les fa
 
 ## 3. Rôle de Mission
 
-Mission fournit un service de mise en relation et l'outil MissionAdmin. **Elle n'emploie aucun Soignant.** Elle n'est ni employeur, ni entreprise de travail temporaire, ni prestataire de soins, et ne perçoit ni ne reverse la rémunération des Soignants. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> si un paiement via la Plateforme est envisagé un jour : il faudrait passer par un prestataire de paiement agréé.</span>
+Mission publie les Missions, met en relation le Client et les Soignants et fournit l'outil MissionAdmin. **Elle n'emploie aucun Soignant.** Elle n'est ni employeur, ni entreprise de travail temporaire, ni prestataire de soins, et ne perçoit ni ne reverse la rémunération des Soignants. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> si un paiement via la Plateforme est envisagé un jour : il faudrait passer par un prestataire de paiement agréé.</span>
 
 **Dans tous les cas, les Soignants sont salariés.** Médecins, infirmiers et autres professionnels de santé ne peuvent pas intervenir comme indépendants ni être payés en simples défraiements. Pour les employer, le Client a deux possibilités.
 
-Il les emploie lui-même et assume seul les obligations de l'employeur : contrat, déclarations, cotisations, paie. Il transmet alors à Mission son attestation de vigilance URSSAF à jour <span class="mark mark-decider"><span class="mark-label">À décider</span> à l'inscription, puis tous les six mois ?</span>.
+Il les emploie lui-même et assume seul les obligations de l'employeur : contrat, déclarations, cotisations, paie. Il transmet alors à Mission son attestation de vigilance URSSAF à jour, à l'inscription puis une fois par an, à la demande de Mission et au moment qu'elle choisit. Sans réponse après deux demandes dans le même mois, son compte est suspendu puis supprimé.
 
 Ou il passe par un prestataire. Mission lui propose ses prestataires partenaires, mais le Client reste libre d'en choisir un autre. Le prestataire salarie alors les Soignants, contracte directement avec le Client (article 5) et fournit lui aussi son attestation URSSAF à Mission. Tout employeur adhère à la charte de Mission, annexée aux présentes.
 
 ## 4. Le service et son prix
 
-Le Client publie ses Missions dans MissionAdmin, gère ses lieux et ses Responsables de lieu, reçoit les Candidatures, consulte les profils des Soignants qui ont candidaté, accepte ou refuse depuis son Mac ou son téléphone et exporte son planning. Le support technique est inclus.
+Le Client gère ses lieux et ses Responsables de lieu, reçoit les Candidatures, consulte les profils des Soignants qui ont candidaté, accepte ou refuse depuis son Mac ou son téléphone et exporte son planning. Le support technique est inclus.
 
-**Le Client paie une mise en relation**, au prix de <span class="mark mark-decider"><span class="mark-label">À décider</span></span> euros HT. Elle est due pour chaque <span class="mark mark-decider"><span class="mark-label">À décider</span> Soignant retenu, ou Mission pourvue</span>, au moment où le Client accepte la Candidature dans la Plateforme. Le prix est fixe : il ne dépend pas de la rémunération du Soignant. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> confirmer que ce mode de calcul évite tout partage d'honoraires.</span>
+**La publication.** L'Équipe Mission publie les Missions pour le Client, contre des frais de mise en ligne fixes de <span class="mark mark-decider"><span class="mark-label">À décider</span> montant</span> euros HT par Mission. Quand l'outil de publication sera disponible, le Client pourra aussi publier lui-même, sans frais ; Mission contrôle alors chaque annonce avant sa mise en ligne.
 
-Restent à fixer : <span class="mark mark-decider"><span class="mark-label">À décider</span></span> un éventuel tarif dégressif ou forfait pour les gros volumes, une offre de lancement (la première mise en relation offerte, par exemple), et ce qui se passe quand un Soignant retenu se désiste (avoir ou remplacement sans frais).
+**Les frais de service.** Quand une Mission est pourvue, Mission facture au Client des frais de service de 9 % du montant de la Mission. Ils s'ajoutent à la rémunération du Soignant, qui est payé exactement pareil : rien n'est prélevé sur son salaire. Aucun frais de service n'est dû si la Mission n'est pas pourvue. <span class="mark mark-decider"><span class="mark-label">À décider</span> assiette des 9 %, rémunération brute du Soignant ou coût employeur.</span> Pour un besoin urgent, une majoration s'ajoute <span class="mark mark-decider"><span class="mark-label">À décider</span> taux, et délai en deçà duquel la Mission est urgente</span>. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> un pourcentage calculé sur le salaire, payé par l'employeur, au regard de la déontologie médicale et du placement.</span>
 
-Les prix sont hors taxes ; la TVA s'y ajoute au taux en vigueur, 20 % aujourd'hui. Mission peut les changer pour l'avenir. Le nouveau prix s'applique aux mises en relation faites après l'avoir annoncé au Client <span class="mark mark-decider"><span class="mark-label">À décider</span> avec quel préavis ; un mois ?</span>.
+**L'abonnement.** Le Client peut aussi s'abonner. L'abonnement comprend un nombre de publications faites par Mission sans frais de mise en ligne <span class="mark mark-decider"><span class="mark-label">À décider</span> 5 par mois ?</span> ; les frais de service restent dus sur les Missions pourvues <span class="mark mark-decider"><span class="mark-label">À décider</span> prix de l'abonnement, et taux des frais de service pour les abonnés</span>.
 
-Le Client ne doit pas contourner la Plateforme : engager directement, pour la même Mission, un Soignant qu'il a connu par elle, sans passer par la mise en relation. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> validité et durée d'une telle clause.</span>
+Les prix sont hors taxes ; la TVA s'y ajoute au taux en vigueur, 20 % aujourd'hui. Mission peut changer ses prix et ses taux pour l'avenir, avec un préavis d'un mois.
+
+Le Client ne doit pas contourner la Plateforme : engager directement, pour la même Mission, un Soignant qu'il a connu par elle, sans passer par Mission ni payer les frais de service. <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> validité et durée d'une telle clause.</span>
 
 ## 5. Passer par un prestataire partenaire
 
-Si le Client ne peut pas ou ne veut pas employer lui-même les Soignants, Mission lui propose ses prestataires partenaires. Le premier est Médicale Assistance ; d'autres rejoindront le réseau, et le Client choisit librement parmi eux. La liste à jour est disponible sur demande <span class="mark mark-decider"><span class="mark-label">À décider</span> ou publiée sur mission.ovh</span>.
+Si le Client ne peut pas ou ne veut pas employer lui-même les Soignants, Mission lui propose ses prestataires partenaires. Le premier est Médicale Assistance ; d'autres rejoindront le réseau, et le Client choisit librement parmi eux. La liste à jour est disponible sur demande.
 
-Le prestataire établit son propre devis, selon le besoin : matériel, fiches de paie, nombre de jours et d'heures travaillés, nombre de Soignants employés. Le contrat est passé entre le Client et le prestataire ; Mission n'y est pas partie et n'en répond pas. La mise en relation reste due à Mission.
+Le prestataire établit son propre devis, selon le besoin : matériel, fiches de paie, nombre de jours et d'heures travaillés, nombre de Soignants employés. Le contrat est passé entre le Client et le prestataire ; Mission n'y est pas partie et n'en répond pas. Les frais de service restent dus à Mission.
 
-Chaque prestataire partenaire signe avec Mission une convention de partenariat et adhère à la charte. <span class="mark mark-decider"><span class="mark-label">À décider</span> un prestataire partenaire verse-t-il quelque chose à Mission pour les clients apportés ? Si oui, à indiquer au Client, et selon les mêmes règles pour tous.</span>
+Chaque prestataire partenaire signe avec Mission une convention de partenariat et adhère à la charte. Il verse à Mission une commission d'apporteur d'affaires pour les clients qu'elle lui apporte, selon les mêmes règles pour tous les partenaires <span class="mark mark-decider"><span class="mark-label">À décider</span> montant ou taux</span>. Mission en informe le Client.
 
 ## 6. Facturation et paiement
 
-Mission facture les mises en relation <span class="mark mark-decider"><span class="mark-label">À décider</span> à chaque acceptation, ou une fois par mois</span>. Les factures sont électroniques <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> calendrier de la facturation électronique obligatoire et plateforme à choisir</span>.
+Mission facture les frais de mise en ligne, les frais de service et l'abonnement <span class="mark mark-decider"><span class="mark-label">À décider</span> à chaque Mission, ou une fois par mois</span>. Les factures sont électroniques <span class="mark mark-verifier"><span class="mark-label">À vérifier</span> calendrier de la facturation électronique obligatoire et plateforme à choisir</span>.
 
 Elles se paient à <span class="mark mark-decider"><span class="mark-label">À décider</span> 30</span> jours date de facture, la loi interdisant de dépasser 60 jours (article L. 441-10 du code de commerce), par virement <span class="mark mark-decider"><span class="mark-label">À décider</span> ou prélèvement, ou carte</span>. Aucun escompte pour paiement anticipé.
 
@@ -50,19 +52,19 @@ En cas de retard, des pénalités courent de plein droit au taux de <span class=
 
 ## 7. Durée et résiliation
 
-Le contrat est conclu pour une durée indéterminée. Chaque partie peut y mettre fin à tout moment par écrit, avec un préavis de <span class="mark mark-decider"><span class="mark-label">À décider</span> un mois</span>. Les mises en relation déjà faites restent dues.
+Le contrat est conclu pour une durée indéterminée. Chaque partie peut y mettre fin à tout moment par écrit, avec un préavis de <span class="mark mark-decider"><span class="mark-label">À décider</span> un mois</span>. Les frais déjà engagés restent dus.
 
-Si l'une des parties manque gravement à ses obligations et n'y remédie pas dans les 30 jours d'une mise en demeure, l'autre peut résilier sans préavis. C'est le cas notamment d'un impayé, d'une Mission illicite, d'une attestation URSSAF due et non fournie, ou d'un contournement de la Plateforme.
+Si l'une des parties manque gravement à ses obligations et n'y remédie pas dans les 30 jours d'une mise en demeure, l'autre peut résilier sans préavis. C'est le cas notamment d'un impayé, d'une Mission illicite, d'une attestation URSSAF non fournie après deux demandes dans le même mois, de trois annulations en moins de six mois, ou d'un contournement de la Plateforme.
 
 À la fin du contrat, l'accès à MissionAdmin est fermé. Le Client peut exporter ses données dans les 30 jours qui précèdent. Ses Missions à venir sont retirées et les Soignants qui y avaient candidaté sont prévenus.
 
 ## 8. Engagements de Mission
 
-Mission donne accès à la Plateforme et la maintient, avec une obligation de moyens. Elle prévient le Client des coupures programmées. Elle vérifie les profils des Soignants comme le décrivent les CGU (numéro RPPS et spécialité, dans l'annuaire public). Elle répond aux demandes de support <span class="mark mark-decider"><span class="mark-label">À décider</span> par quel canal et sous quel délai</span>. Elle ne garantit ni un nombre de Candidatures, ni que chaque Mission sera pourvue.
+Mission met tout en œuvre pour donner accès à la Plateforme et la maintenir (obligation de moyens). Elle prévient le Client des coupures programmées. Elle vérifie les profils des Soignants comme le décrivent les CGU ; un profil non vérifié ne peut pas candidater. Elle contrôle les annonces avant leur mise en ligne et peut contrôler par sondage une Mission pourvue pour vérifier que les CGU et les CGV sont respectées. Elle répond aux demandes de support <span class="mark mark-decider"><span class="mark-label">À décider</span> par quel canal et sous quel délai</span>. Elle ne garantit ni un nombre de Candidatures, ni que chaque Mission sera pourvue.
 
 ## 9. Engagements du Client
 
-Le Client paie à l'échéance. Il publie des Missions réelles et exactes, sans aucune donnée de patient ni donnée de santé. Avant chaque Mission, il vérifie lui-même le diplôme, l'autorisation d'exercer et l'assurance du Soignant retenu. Il le fait salarier, directement ou par son prestataire : contrat de travail écrit, déclaration préalable à l'embauche, salaire, durées de travail et de repos, déclarations sociales. Il ne lui impose jamais un statut d'indépendant ni une facturation d'honoraires. Il en assume les obligations sociales et fiscales, y compris l'obligation de vigilance des articles L. 8222-1 et suivants du code du travail. Il reste responsable du dispositif médical et de secours de ses événements (la présence d'un médecin ne remplace pas un dispositif prévisionnel de secours obligatoire), garde ses accès confidentiels et retire ceux qui ne servent plus. Il prévient les Soignants s'il modifie ou annule une Mission.
+Le Client paie à l'échéance. Il publie des Missions réelles et exactes, sans aucune donnée de patient ni donnée de santé. Avant chaque Mission, il vérifie lui-même le diplôme, l'autorisation d'exercer et l'assurance du Soignant retenu. Il le fait salarier, directement ou par son prestataire : contrat de travail écrit, déclaration préalable à l'embauche, salaire, durées de travail et de repos, déclarations sociales. Il ne lui impose jamais un statut d'indépendant ni une facturation d'honoraires. Il en assume les obligations sociales et fiscales, y compris l'obligation de vigilance des articles L. 8222-1 et suivants du code du travail. Il reste responsable du dispositif médical et de secours de ses événements (la présence d'un médecin ne remplace pas un dispositif prévisionnel de secours obligatoire), garde ses accès confidentiels et retire ceux qui ne servent plus. Il prévient les Soignants s'il modifie ou annule une Mission, et répond aux contrôles par sondage de Mission en lui montrant que les Soignants ont bien été salariés.
 
 ## 10. Données personnelles
 
