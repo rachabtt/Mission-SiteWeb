@@ -21,7 +21,7 @@ const toc = [
   active="decider"
   eyebrow={`CGU et CGV · ${data.version}`}
   title="Points à décider"
-  intro={`Les CGU laissent ${data.docs.cgu.nbDecider} blancs et les CGV ${data.docs.cgv.nbDecider}. Plusieurs portent sur la même question : on les regroupe ici en ${data.sujets.length} sujets à trancher, puis ${data.autres.length} réglages plus courts. Ce qui a été décidé en réunion est rappelé en tête. Chaque point renvoie aux articles concernés.`}
+  intro={`${data.docs.cgu.nbDecider === 0 ? `Les CGU n’ont plus de blanc ; les CGV en laissent ${data.docs.cgv.nbDecider}.` : `Les CGU laissent ${data.docs.cgu.nbDecider} blancs et les CGV ${data.docs.cgv.nbDecider}.`} Plusieurs portent sur la même question : on les regroupe ici en ${data.sujets.length} sujets à trancher, puis ${data.autres.length} réglages plus courts. Ce qui a été décidé en réunion est rappelé en tête. Chaque point renvoie aux articles concernés.`}
   toc={toc}
 >
   {data.decide && (

@@ -15,10 +15,11 @@ interface Props {
 }
 
 const { active, title, eyebrow, intro, toc = [], meta = [] } = Astro.props;
-const lienDecider =
-  active === "cgu"
-    ? `Ces ${data.docs.cgu.nbDecider} blancs sont regroupés, avec ceux des CGV, dans les points à décider`
-    : `Ces ${data.docs.cgv.nbDecider} blancs sont regroupés, avec ceux des CGU, dans les points à décider`;
+const blancs = (n: number, autre: string) =>
+  n === 0
+    ? `Plus aucun blanc à remplir ici : voir ce qui a été décidé et ce qui reste ouvert`
+    : `Ces ${n} blancs sont regroupés, avec ceux des ${autre}, dans les points à décider`;
+const lienDecider = active === "cgu" ? blancs(data.docs.cgu.nbDecider, "CGV") : blancs(data.docs.cgv.nbDecider, "CGU");
 
 const onglets: { id: Onglet; label: string; href: string; badge?: number }[] = [
   { id: "cgu", label: "CGU", href: "/cgu" },
